@@ -168,6 +168,54 @@
           "user_approved": true
         }
       }
+    ],
+    "2026-11-29": [
+      {
+        "id": "egi-fiber-optics-premium-v2",
+        "category": "technology",
+        "renderer": "premium-approved-v2",
+        "title": "How Fiber Optics Carry Data With Light ⚡ #Shorts",
+        "description": "Follow light from a laser through the glass core of an optical fiber. See total internal reflection at the core-cladding boundary and how a photodiode converts received pulses back into electrical signals. Original simplified 3D animation; pulse speed and dimensions are illustrative. #FiberOptics #Technology #Engineering #EGI",
+        "tags": [
+          "fiber optics",
+          "total internal reflection",
+          "optical fiber",
+          "networking",
+          "photodiode",
+          "engineering",
+          "technology",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-fiber-optics-premium-v2",
+          "file": "EGI_Fiber_Optics_V2.mp4",
+          "sha256": "63a662d82909285943b53c2b2bbc536836b50ec1105ecab68e7171633dd939bd",
+          "source_commit": "ea7c9c41b1a9bdcb0f51970cda909fe9ba374fe6",
+          "source_run": 46140884552,
+          "source_artifact": 15266249379,
+          "artifact_name": "egi-fiber-v2-full-preview",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "63a662d82909285943b53c2b2bbc536836b50ec1105ecab68e7171633dd939bd",
+            "source_commit": "ea7c9c41b1a9bdcb0f51970cda909fe9ba374fe6",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User explicitly approved the final 24-second MP4 on 2026-11-28 and requested publication on 2026-11-29. AV acceptance is the user's review, not an assertion that the assistant listened. Independent SHA256, ffprobe, full decode, geometry and narration timing checks passed; original procedural geometry and pinned Kokoro narration. The superseded 16-second preview is not authorized."
+          }
+        }
+      }
     ]
   }
 }
