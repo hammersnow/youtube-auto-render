@@ -216,6 +216,54 @@
           }
         }
       }
+    ],
+    "2026-11-30": [
+      {
+        "id": "egi-cpu-cache-premium-v2",
+        "category": "software",
+        "renderer": "premium-approved-v2",
+        "title": "Why CPU Cache Is So Fast ⚡ #Shorts",
+        "description": "Follow a first read through a cache miss, main memory fetch and cache line refill. Then see how a repeated request hits the cache and avoids the longer trip. Original simplified single-level 3D cache model; timings and geometry are illustrative, not measured CPU latency. #CPU #Cache #Technology #Engineering #EGI",
+        "tags": [
+          "CPU cache",
+          "cache hit",
+          "cache miss",
+          "RAM",
+          "computer architecture",
+          "computer science",
+          "technology",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-cpu-cache-premium-v2",
+          "file": "EGI_CPU_Cache_V2.mp4",
+          "sha256": "3e200adbc94b759a1ab0cb4724e930039a973f98c6a302146cf0d0a0dc79e78e",
+          "source_commit": "4e338d0bea01b94a1d5c7bd97b7a0b7d987d8d55",
+          "source_run": 46165458801,
+          "source_artifact": 15277001853,
+          "artifact_name": "egi-cache-v2-full-preview",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "3e200adbc94b759a1ab0cb4724e930039a973f98c6a302146cf0d0a0dc79e78e",
+            "source_commit": "4e338d0bea01b94a1d5c7bd97b7a0b7d987d8d55",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted this exact final CPU Cache 24-second preview on 29 November 2026 after receiving the MP4 and quality observations. AV acceptance is the user's approval, not a claim the assistant directly listened. Independent SHA256SUMS, ffprobe (720 native 1080x1920 30fps H264/AAC), full decode and narration timing checks passed. Original procedural 3D geometry; simplified single-level read-allocate teaching model and pinned Kokoro narration. Future episodes should strengthen data motion and hit/miss contrast."
+          }
+        }
+      }
     ]
   }
 }
