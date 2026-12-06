@@ -264,6 +264,54 @@
           }
         }
       }
+    ],
+    "2026-12-06": [
+      {
+        "id": "egi-lidar-premium-v2",
+        "category": "technology",
+        "renderer": "premium-approved-v2",
+        "title": "How LiDAR Measures Distance With Light ⚡ #Shorts",
+        "description": "Follow a laser pulse to a nearby and a farther target, watch the reflected light return, and discover how round-trip flight time reveals distance. Original 3D educational schematic; visible rays, scale and slow-motion timing are illustrative. #LiDAR #Technology #Engineering #EGI",
+        "tags": [
+          "LiDAR",
+          "laser",
+          "time of flight",
+          "distance measurement",
+          "sensors",
+          "engineering",
+          "technology",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-lidar-premium-v2",
+          "file": "EGI_LiDAR_V2.mp4",
+          "sha256": "88f7dbcfb33e96712245291e2de3524ad738d9a9d4fb22910e6e3f5f31473fde",
+          "source_commit": "0d91baf99007b62b12f6dcc982a0cfe51cbb9835",
+          "source_run": 47293391567,
+          "source_artifact": 15831502605,
+          "artifact_name": "egi-lidar-v2-full-preview",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "88f7dbcfb33e96712245291e2de3524ad738d9a9d4fb22910e6e3f5f31473fde",
+            "source_commit": "0d91baf99007b62b12f6dcc982a0cfe51cbb9835",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted the exact 24-second LiDAR preview on 6 December 2026 after receiving the MP4 and being told direct audio listening had not been performed by the assistant. AV acceptance is the user's review. Independent manifest SHA256, ffprobe, full decode, 720 native frames, 186 original procedural meshes, geometry/source and narration timing checked. Simplified direct time-of-flight teaching model, no calibrated measurement claims, original visuals and established pinned Kokoro narration."
+          }
+        }
+      }
     ]
   }
 }
