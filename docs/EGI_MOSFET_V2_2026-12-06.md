@@ -1,0 +1,3 @@
+# MOSFET switching premium candidate — 6 Dec 2026
+
+Original planar enhancement NMOS cutaway, p-type body tied to source, n+ drain/source, insulated gate, induced channel, symbolic conventional current in resistive-load circuit. No DC conduction through gate oxide or numerical device simulation claimed. Source: https://www.infineon.com/product-information/how-does-a-mosfet-work and https://toshiba.semicon-storage.com/ap-en/semiconductor/knowledge/faq/mosfet/how-do-n-channel-mosfets-work.html . 24s / 720 native 1080x1920 frames at 30fps, 8x90 shards, Blender 4.5.16 Cycles 32 adaptive OIDN, Kokoro af_heart. Separate preview only; no publication until technical and full AV approval. LiDAR pending approval does not block this independent production.
