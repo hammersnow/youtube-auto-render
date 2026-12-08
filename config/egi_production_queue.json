@@ -96,6 +96,106 @@
           "TIMING CHANGES THE PICTURE"
         ]
       ]
+    },
+    {
+      "id": "egi-ball-check-valve-premium-v2",
+      "slug": "ball_check_valve",
+      "revision": 1,
+      "scene_type": "declarative",
+      "title": "HOW A CHECK VALVE STOPS BACKFLOW",
+      "scope": "Axial ball check valve cutaway: forward pressure lifts the ball off a seat, reverse pressure closes it; symbolic flow paths, no CFD.",
+      "sources": [
+        "https://www.asahi-america.com/valves-actuation/thermoplastic-valves/check-valves/ball-check/",
+        "https://www.flomatic.com/valves/ball-check/"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "How can a simple ball stop water flowing backwards?",
+          "ONE WAY VALVE"
+        ],
+        [
+          4,
+          8,
+          "Forward pressure lifts the ball away from its seat.",
+          "BALL LIFTS"
+        ],
+        [
+          8,
+          13,
+          "The opening lets fluid pass around the ball to the outlet.",
+          "FORWARD FLOW"
+        ],
+        [
+          13,
+          18,
+          "Reverse pressure pushes the ball back onto the seat.",
+          "REVERSE PRESSURE"
+        ],
+        [
+          18,
+          21,
+          "The sealed opening blocks reverse flow.",
+          "BACKFLOW BLOCKED"
+        ],
+        [
+          21,
+          23,
+          "Flow in one direction.",
+          "ONE WAY ONLY"
+        ]
+      ]
+    },
+    {
+      "id": "egi-optical-encoder-premium-v2",
+      "slug": "optical_encoder",
+      "revision": 1,
+      "scene_type": "declarative",
+      "title": "HOW AN OPTICAL ENCODER COUNTS MOTION",
+      "scope": "Single-channel incremental optical encoder. Rotating teeth gate a fixed light beam; pulses count relative movement, not absolute position or direction. Symbolic scale.",
+      "sources": [
+        "https://www.ti.com/document-viewer/lit/html/SLYA061/GUID-F9A264B7-E691-4BEA-A7E6-91D22B359196",
+        "https://www.faulhaber.com/en/products/encoders/incremental-encoders/"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "How does a machine measure tiny turns of a shaft?",
+          "OPTICAL ENCODER"
+        ],
+        [
+          4,
+          8,
+          "A slotted code disk sits between a light and a detector.",
+          "LIGHT AND CODE DISK"
+        ],
+        [
+          8,
+          13,
+          "As the disk turns, openings pass light and teeth block it.",
+          "LIGHT PULSES"
+        ],
+        [
+          13,
+          18,
+          "The detector converts those light pulses into electrical signals.",
+          "ELECTRICAL PULSES"
+        ],
+        [
+          18,
+          21,
+          "Counting pulses measures relative rotation.",
+          "COUNT THE PULSES"
+        ],
+        [
+          21,
+          23,
+          "Motion becomes a count.",
+          "MOTION TO DATA"
+        ]
+      ]
     }
   ]
 }
