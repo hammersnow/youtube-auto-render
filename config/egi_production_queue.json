@@ -196,6 +196,55 @@
           "MOTION TO DATA"
         ]
       ]
+    },
+    {
+      "id": "egi-electromagnetic-relay-premium-v2",
+      "slug": "electromagnetic_relay",
+      "revision": 1,
+      "scene_type": "declarative",
+      "title": "HOW A RELAY SWITCHES A SEPARATE CIRCUIT",
+      "scope": "Normally-open electromagnetic relay with a hinged armature, fixed iron core, return spring and isolated load contacts. Symbolic current and magnetic flux; no quantitative field simulation.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Relay"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "How can a small current switch a separate circuit?",
+          "ELECTROMAGNETIC RELAY"
+        ],
+        [
+          4,
+          8,
+          "Current through a coil magnetizes its iron core.",
+          "COIL ENERGIZED"
+        ],
+        [
+          8,
+          13,
+          "The core attracts a hinged iron armature against a spring.",
+          "MAGNETIC ATTRACTION"
+        ],
+        [
+          13,
+          18,
+          "The moving contact meets the fixed contact, completing the load circuit.",
+          "CONTACTS CLOSE"
+        ],
+        [
+          18,
+          21,
+          "Switch off the coil, and the spring opens the contacts.",
+          "SPRING RETURN"
+        ],
+        [
+          21,
+          23,
+          "Two circuits, one mechanical switch.",
+          "ISOLATED SWITCHING"
+        ]
+      ]
     }
   ]
 }
