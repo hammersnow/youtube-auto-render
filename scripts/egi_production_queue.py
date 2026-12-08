@@ -2,6 +2,7 @@
 import json, os, re, subprocess
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from egi_scene_schema import validate_scene
 
 ROOT=Path(__file__).resolve().parents[1]
 MAX_PENDING=4
@@ -16,7 +17,12 @@ def validate(entries):
         ids.add(eid);slugs.add(slug)
         if len(e['cues'])!=6 or [(a,b) for a,b,_,_ in e['cues']]!=[(0,4),(4,8),(8,13),(13,18),(18,21),(21,23)]:
             raise ValueError('cue/shot mismatch')
-        if not e['sources'] or not (ROOT/'egi_preview/premium_episodes'/f'{slug}.py').is_file():raise ValueError('missing source')
+        if not e['sources']:raise ValueError('missing reference')
+        mode=e.get('scene_type','python')
+        if mode=='python':
+            if not (ROOT/'egi_preview/premium_episodes'/f'{slug}.py').is_file():raise ValueError('missing scene module')
+        elif mode=='declarative':validate_scene(json.loads((ROOT/'egi_preview/premium_scenes'/f'{slug}.json').read_text()))
+        else:raise ValueError('unknown scene type')
     return entries
 
 def names(e):

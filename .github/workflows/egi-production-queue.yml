@@ -8,6 +8,8 @@ on:
       - 'config/egi_production_queue.json'
       - 'egi_preview/premium_**'
       - 'scripts/egi_production_queue.py'
+      - 'scripts/egi_scene_schema.py'
+      - 'tests/test_egi_scene_schema.py'
       - 'tests/test_egi_production_queue.py'
       - '.github/workflows/egi-production-queue.yml'
   workflow_dispatch:
@@ -35,7 +37,8 @@ jobs:
       - name: Validate scheduler and source syntax
         run: |
           python tests/test_egi_production_queue.py
-          python -m py_compile egi_preview/premium_scene_common.py egi_preview/premium_compose.py egi_preview/premium_episodes/*.py
+          python tests/test_egi_scene_schema.py
+          python -m py_compile egi_preview/premium_scene_common.py egi_preview/premium_compose.py egi_preview/premium_render.py egi_preview/premium_episodes/*.py
       - name: Select next unproduced episode
         id: select
         env:
@@ -66,9 +69,9 @@ jobs:
         run: bash egi_preview/premium_install.sh
       - name: Freeze common scene and projected labels
         run: |
-          python -m py_compile "egi_preview/premium_episodes/$EGI_EPISODE.py" egi_preview/premium_compose.py
+          python -m py_compile egi_preview/premium_render.py egi_preview/premium_compose.py
           mkdir -p frames preview
-          /tmp/egi-blender/blender -b -t 4 --python-exit-code 1 --python "egi_preview/premium_episodes/$EGI_EPISODE.py" > prepare.log 2>&1 || { tail -100 prepare.log; exit 1; }
+          /tmp/egi-blender/blender -b -t 4 --python-exit-code 1 --python egi_preview/premium_render.py > prepare.log 2>&1 || { tail -100 prepare.log; exit 1; }
           tail -10 prepare.log
           python - <<'PY'
           import json

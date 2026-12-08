@@ -1,0 +1,25 @@
+name: EGI declarative scene validation (no render/publish)
+on:
+  push:
+    branches: [rd-egi-declarative-20261208]
+  pull_request:
+    paths:
+      - 'config/egi_production_queue.json'
+      - 'egi_preview/premium_**'
+      - 'scripts/egi_production_queue.py'
+      - 'scripts/egi_scene_schema.py'
+      - 'tests/test_egi_scene_schema.py'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python tests/test_egi_production_queue.py
+          python tests/test_egi_scene_schema.py
+          python -m py_compile egi_preview/premium_render.py egi_preview/premium_scene_common.py egi_preview/premium_compose.py

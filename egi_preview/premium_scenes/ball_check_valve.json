@@ -1,0 +1,3949 @@
+{
+  "version": 1,
+  "scope": "Axial ball check valve cutaway: forward pressure lifts the ball off a seat, reverse pressure closes it; symbolic flow paths, no CFD.",
+  "materials": {
+    "navy": {
+      "rgb": [
+        0.018,
+        0.038,
+        0.065
+      ],
+      "metal": 0,
+      "rough": 0.6,
+      "emission": 0
+    },
+    "steel": {
+      "rgb": [
+        0.53,
+        0.63,
+        0.74
+      ],
+      "metal": 0.88,
+      "rough": 0.27,
+      "emission": 0
+    },
+    "dark": {
+      "rgb": [
+        0.08,
+        0.14,
+        0.21
+      ],
+      "metal": 0.62,
+      "rough": 0.35,
+      "emission": 0
+    },
+    "gold": {
+      "rgb": [
+        0.79,
+        0.45,
+        0.12
+      ],
+      "metal": 0.8,
+      "rough": 0.28,
+      "emission": 0
+    },
+    "rubber": {
+      "rgb": [
+        0.025,
+        0.035,
+        0.045
+      ],
+      "metal": 0,
+      "rough": 0.7,
+      "emission": 0
+    },
+    "blue": {
+      "rgb": [
+        0.04,
+        0.35,
+        0.65
+      ],
+      "metal": 0.3,
+      "rough": 0.28,
+      "emission": 0
+    },
+    "cyan": {
+      "rgb": [
+        0.05,
+        0.8,
+        1
+      ],
+      "metal": 0,
+      "rough": 0.25,
+      "emission": 5
+    },
+    "amber": {
+      "rgb": [
+        1,
+        0.34,
+        0.06
+      ],
+      "metal": 0,
+      "rough": 0.25,
+      "emission": 4
+    },
+    "green": {
+      "rgb": [
+        0.06,
+        0.9,
+        0.4
+      ],
+      "metal": 0,
+      "rough": 0.25,
+      "emission": 4
+    }
+  },
+  "objects": [
+    {
+      "kind": "cube",
+      "name": "Studio floor",
+      "material": "navy",
+      "loc": [
+        0,
+        0,
+        -1.9
+      ],
+      "dim": [
+        20,
+        25,
+        0.2
+      ],
+      "bevel": 0
+    },
+    {
+      "kind": "cube",
+      "name": "Machined support rail",
+      "material": "dark",
+      "loc": [
+        0,
+        0,
+        -1.38
+      ],
+      "dim": [
+        4.7,
+        10.7,
+        0.4
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 0",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        -4.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 0",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        -4.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 0",
+      "material": "steel",
+      "loc": [
+        1.95,
+        -4.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 0",
+      "material": "gold",
+      "loc": [
+        1.95,
+        -4.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 1",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        -3.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 1",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        -3.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 1",
+      "material": "steel",
+      "loc": [
+        1.95,
+        -3.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 1",
+      "material": "gold",
+      "loc": [
+        1.95,
+        -3.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 2",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        -2.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 2",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        -2.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 2",
+      "material": "steel",
+      "loc": [
+        1.95,
+        -2.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 2",
+      "material": "gold",
+      "loc": [
+        1.95,
+        -2.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 3",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        -1.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 3",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        -1.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 3",
+      "material": "steel",
+      "loc": [
+        1.95,
+        -1.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 3",
+      "material": "gold",
+      "loc": [
+        1.95,
+        -1.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 4",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        -0.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 4",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        -0.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 4",
+      "material": "steel",
+      "loc": [
+        1.95,
+        -0.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 4",
+      "material": "gold",
+      "loc": [
+        1.95,
+        -0.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 5",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        0.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 5",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        0.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 5",
+      "material": "steel",
+      "loc": [
+        1.95,
+        0.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 5",
+      "material": "gold",
+      "loc": [
+        1.95,
+        0.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 6",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        1.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 6",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        1.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 6",
+      "material": "steel",
+      "loc": [
+        1.95,
+        1.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 6",
+      "material": "gold",
+      "loc": [
+        1.95,
+        1.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 7",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        2.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 7",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        2.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 7",
+      "material": "steel",
+      "loc": [
+        1.95,
+        2.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 7",
+      "material": "gold",
+      "loc": [
+        1.95,
+        2.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 8",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        3.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 8",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        3.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 8",
+      "material": "steel",
+      "loc": [
+        1.95,
+        3.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 8",
+      "material": "gold",
+      "loc": [
+        1.95,
+        3.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert -1.95 9",
+      "material": "steel",
+      "loc": [
+        -1.95,
+        4.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener -1.95 9",
+      "material": "gold",
+      "loc": [
+        -1.95,
+        4.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "cube",
+      "name": "Rail insert 1.95 9",
+      "material": "steel",
+      "loc": [
+        1.95,
+        4.5,
+        -1.12
+      ],
+      "dim": [
+        0.33,
+        0.35,
+        0.13
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Rail fastener 1.95 9",
+      "material": "gold",
+      "loc": [
+        1.95,
+        4.5,
+        -1
+      ],
+      "radius": 0.085,
+      "depth": 0.11
+    },
+    {
+      "kind": "annulus",
+      "name": "Inlet cutaway",
+      "material": "blue",
+      "loc": [
+        0,
+        -3.1,
+        0
+      ],
+      "inner": 0.52,
+      "outer": 0.82,
+      "depth": 2.8,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Valve chamber cutaway",
+      "material": "blue",
+      "loc": [
+        0,
+        0.02,
+        0
+      ],
+      "inner": 1.12,
+      "outer": 1.32,
+      "depth": 3.4,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Outlet cutaway",
+      "material": "blue",
+      "loc": [
+        0,
+        3.05,
+        0
+      ],
+      "inner": 0.57,
+      "outer": 0.82,
+      "depth": 2.65,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Flange -4.38",
+      "material": "steel",
+      "loc": [
+        0,
+        -4.38,
+        0
+      ],
+      "inner": 0.57,
+      "outer": 1.49,
+      "depth": 0.2,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "torus",
+      "name": "Flange seal -4.38",
+      "material": "rubber",
+      "loc": [
+        0,
+        -4.25,
+        0
+      ],
+      "major": 0.76,
+      "minor": 0.055,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 0",
+      "material": "gold",
+      "loc": [
+        -1.196558042091941,
+        -4.38,
+        -0.2380101928596766
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 0",
+      "material": "steel",
+      "loc": [
+        -1.196558042091941,
+        -4.1899999999999995,
+        -0.2380101928596766
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 1",
+      "material": "gold",
+      "loc": [
+        -1.0143929270091054,
+        -4.38,
+        -0.6777956842839143
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 1",
+      "material": "steel",
+      "loc": [
+        -1.0143929270091054,
+        -4.1899999999999995,
+        -0.6777956842839143
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 2",
+      "material": "gold",
+      "loc": [
+        -0.6777956842839147,
+        -4.38,
+        -1.0143929270091052
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 2",
+      "material": "steel",
+      "loc": [
+        -0.6777956842839147,
+        -4.1899999999999995,
+        -1.0143929270091052
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 3",
+      "material": "gold",
+      "loc": [
+        -0.23801019285967698,
+        -4.38,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 3",
+      "material": "steel",
+      "loc": [
+        -0.23801019285967698,
+        -4.1899999999999995,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 4",
+      "material": "gold",
+      "loc": [
+        0.23801019285967653,
+        -4.38,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 4",
+      "material": "steel",
+      "loc": [
+        0.23801019285967653,
+        -4.1899999999999995,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 5",
+      "material": "gold",
+      "loc": [
+        0.6777956842839142,
+        -4.38,
+        -1.0143929270091054
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 5",
+      "material": "steel",
+      "loc": [
+        0.6777956842839142,
+        -4.1899999999999995,
+        -1.0143929270091054
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 6",
+      "material": "gold",
+      "loc": [
+        1.0143929270091052,
+        -4.38,
+        -0.6777956842839147
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 6",
+      "material": "steel",
+      "loc": [
+        1.0143929270091052,
+        -4.1899999999999995,
+        -0.6777956842839147
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -4.38 7",
+      "material": "gold",
+      "loc": [
+        1.196558042091941,
+        -4.38,
+        -0.23801019285967703
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -4.38 7",
+      "material": "steel",
+      "loc": [
+        1.196558042091941,
+        -4.1899999999999995,
+        -0.23801019285967703
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Flange -1.65",
+      "material": "steel",
+      "loc": [
+        0,
+        -1.65,
+        0
+      ],
+      "inner": 0.57,
+      "outer": 1.49,
+      "depth": 0.2,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "torus",
+      "name": "Flange seal -1.65",
+      "material": "rubber",
+      "loc": [
+        0,
+        -1.52,
+        0
+      ],
+      "major": 0.76,
+      "minor": 0.055,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 0",
+      "material": "gold",
+      "loc": [
+        -1.196558042091941,
+        -1.65,
+        -0.2380101928596766
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 0",
+      "material": "steel",
+      "loc": [
+        -1.196558042091941,
+        -1.46,
+        -0.2380101928596766
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 1",
+      "material": "gold",
+      "loc": [
+        -1.0143929270091054,
+        -1.65,
+        -0.6777956842839143
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 1",
+      "material": "steel",
+      "loc": [
+        -1.0143929270091054,
+        -1.46,
+        -0.6777956842839143
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 2",
+      "material": "gold",
+      "loc": [
+        -0.6777956842839147,
+        -1.65,
+        -1.0143929270091052
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 2",
+      "material": "steel",
+      "loc": [
+        -0.6777956842839147,
+        -1.46,
+        -1.0143929270091052
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 3",
+      "material": "gold",
+      "loc": [
+        -0.23801019285967698,
+        -1.65,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 3",
+      "material": "steel",
+      "loc": [
+        -0.23801019285967698,
+        -1.46,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 4",
+      "material": "gold",
+      "loc": [
+        0.23801019285967653,
+        -1.65,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 4",
+      "material": "steel",
+      "loc": [
+        0.23801019285967653,
+        -1.46,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 5",
+      "material": "gold",
+      "loc": [
+        0.6777956842839142,
+        -1.65,
+        -1.0143929270091054
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 5",
+      "material": "steel",
+      "loc": [
+        0.6777956842839142,
+        -1.46,
+        -1.0143929270091054
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 6",
+      "material": "gold",
+      "loc": [
+        1.0143929270091052,
+        -1.65,
+        -0.6777956842839147
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 6",
+      "material": "steel",
+      "loc": [
+        1.0143929270091052,
+        -1.46,
+        -0.6777956842839147
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt -1.65 7",
+      "material": "gold",
+      "loc": [
+        1.196558042091941,
+        -1.65,
+        -0.23801019285967703
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer -1.65 7",
+      "material": "steel",
+      "loc": [
+        1.196558042091941,
+        -1.46,
+        -0.23801019285967703
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Flange 1.72",
+      "material": "steel",
+      "loc": [
+        0,
+        1.72,
+        0
+      ],
+      "inner": 0.57,
+      "outer": 1.49,
+      "depth": 0.2,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "torus",
+      "name": "Flange seal 1.72",
+      "material": "rubber",
+      "loc": [
+        0,
+        1.85,
+        0
+      ],
+      "major": 0.76,
+      "minor": 0.055,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 0",
+      "material": "gold",
+      "loc": [
+        -1.196558042091941,
+        1.72,
+        -0.2380101928596766
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 0",
+      "material": "steel",
+      "loc": [
+        -1.196558042091941,
+        1.91,
+        -0.2380101928596766
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 1",
+      "material": "gold",
+      "loc": [
+        -1.0143929270091054,
+        1.72,
+        -0.6777956842839143
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 1",
+      "material": "steel",
+      "loc": [
+        -1.0143929270091054,
+        1.91,
+        -0.6777956842839143
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 2",
+      "material": "gold",
+      "loc": [
+        -0.6777956842839147,
+        1.72,
+        -1.0143929270091052
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 2",
+      "material": "steel",
+      "loc": [
+        -0.6777956842839147,
+        1.91,
+        -1.0143929270091052
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 3",
+      "material": "gold",
+      "loc": [
+        -0.23801019285967698,
+        1.72,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 3",
+      "material": "steel",
+      "loc": [
+        -0.23801019285967698,
+        1.91,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 4",
+      "material": "gold",
+      "loc": [
+        0.23801019285967653,
+        1.72,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 4",
+      "material": "steel",
+      "loc": [
+        0.23801019285967653,
+        1.91,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 5",
+      "material": "gold",
+      "loc": [
+        0.6777956842839142,
+        1.72,
+        -1.0143929270091054
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 5",
+      "material": "steel",
+      "loc": [
+        0.6777956842839142,
+        1.91,
+        -1.0143929270091054
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 6",
+      "material": "gold",
+      "loc": [
+        1.0143929270091052,
+        1.72,
+        -0.6777956842839147
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 6",
+      "material": "steel",
+      "loc": [
+        1.0143929270091052,
+        1.91,
+        -0.6777956842839147
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 1.72 7",
+      "material": "gold",
+      "loc": [
+        1.196558042091941,
+        1.72,
+        -0.23801019285967703
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 1.72 7",
+      "material": "steel",
+      "loc": [
+        1.196558042091941,
+        1.91,
+        -0.23801019285967703
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Flange 4.35",
+      "material": "steel",
+      "loc": [
+        0,
+        4.35,
+        0
+      ],
+      "inner": 0.57,
+      "outer": 1.49,
+      "depth": 0.2,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "torus",
+      "name": "Flange seal 4.35",
+      "material": "rubber",
+      "loc": [
+        0,
+        4.4799999999999995,
+        0
+      ],
+      "major": 0.76,
+      "minor": 0.055,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 0",
+      "material": "gold",
+      "loc": [
+        -1.196558042091941,
+        4.35,
+        -0.2380101928596766
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 0",
+      "material": "steel",
+      "loc": [
+        -1.196558042091941,
+        4.54,
+        -0.2380101928596766
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 1",
+      "material": "gold",
+      "loc": [
+        -1.0143929270091054,
+        4.35,
+        -0.6777956842839143
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 1",
+      "material": "steel",
+      "loc": [
+        -1.0143929270091054,
+        4.54,
+        -0.6777956842839143
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 2",
+      "material": "gold",
+      "loc": [
+        -0.6777956842839147,
+        4.35,
+        -1.0143929270091052
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 2",
+      "material": "steel",
+      "loc": [
+        -0.6777956842839147,
+        4.54,
+        -1.0143929270091052
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 3",
+      "material": "gold",
+      "loc": [
+        -0.23801019285967698,
+        4.35,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 3",
+      "material": "steel",
+      "loc": [
+        -0.23801019285967698,
+        4.54,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 4",
+      "material": "gold",
+      "loc": [
+        0.23801019285967653,
+        4.35,
+        -1.196558042091941
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 4",
+      "material": "steel",
+      "loc": [
+        0.23801019285967653,
+        4.54,
+        -1.196558042091941
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 5",
+      "material": "gold",
+      "loc": [
+        0.6777956842839142,
+        4.35,
+        -1.0143929270091054
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 5",
+      "material": "steel",
+      "loc": [
+        0.6777956842839142,
+        4.54,
+        -1.0143929270091054
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 6",
+      "material": "gold",
+      "loc": [
+        1.0143929270091052,
+        4.35,
+        -0.6777956842839147
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 6",
+      "material": "steel",
+      "loc": [
+        1.0143929270091052,
+        4.54,
+        -0.6777956842839147
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange bolt 4.35 7",
+      "material": "gold",
+      "loc": [
+        1.196558042091941,
+        4.35,
+        -0.23801019285967703
+      ],
+      "radius": 0.09,
+      "depth": 0.32,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Flange washer 4.35 7",
+      "material": "steel",
+      "loc": [
+        1.196558042091941,
+        4.54,
+        -0.23801019285967703
+      ],
+      "radius": 0.14,
+      "depth": 0.065,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 0",
+      "material": "steel",
+      "loc": [
+        0,
+        -1.4,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 1",
+      "material": "steel",
+      "loc": [
+        0,
+        -1.0499999999999998,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 2",
+      "material": "steel",
+      "loc": [
+        0,
+        -0.7,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 3",
+      "material": "steel",
+      "loc": [
+        0,
+        -0.3500000000000001,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 4",
+      "material": "steel",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 5",
+      "material": "steel",
+      "loc": [
+        0,
+        0.3500000000000001,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 6",
+      "material": "steel",
+      "loc": [
+        0,
+        0.6999999999999997,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 7",
+      "material": "steel",
+      "loc": [
+        0,
+        1.0499999999999998,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Chamber cooling rib 8",
+      "material": "steel",
+      "loc": [
+        0,
+        1.4,
+        0
+      ],
+      "inner": 1.32,
+      "outer": 1.4,
+      "depth": 0.09,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "annulus",
+      "name": "Seat lip",
+      "material": "gold",
+      "loc": [
+        0,
+        -1.15,
+        0
+      ],
+      "inner": 0.54,
+      "outer": 1.1,
+      "depth": 0.2,
+      "start": 3.141592653589793,
+      "end": 6.283185307179586,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "torus",
+      "name": "Resilient seat",
+      "material": "rubber",
+      "loc": [
+        0,
+        -1.04,
+        0
+      ],
+      "major": 0.56,
+      "minor": 0.08,
+      "rot": [
+        1.5707963267948966,
+        0,
+        0
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Ball guide -0.84",
+      "material": "steel",
+      "loc": [
+        -0.84,
+        0.38,
+        -0.12
+      ],
+      "dim": [
+        0.13,
+        2.15,
+        0.12
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Ball guide 0.84",
+      "material": "steel",
+      "loc": [
+        0.84,
+        0.38,
+        -0.12
+      ],
+      "dim": [
+        0.13,
+        2.15,
+        0.12
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Retainer bridge 0",
+      "material": "steel",
+      "loc": [
+        -0.82,
+        1.43,
+        -0.3
+      ],
+      "dim": [
+        0.13,
+        0.18,
+        0.53
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Retainer bridge 1",
+      "material": "steel",
+      "loc": [
+        -0.41,
+        1.43,
+        -0.3
+      ],
+      "dim": [
+        0.13,
+        0.18,
+        0.53
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Retainer bridge 2",
+      "material": "steel",
+      "loc": [
+        0,
+        1.43,
+        -0.3
+      ],
+      "dim": [
+        0.13,
+        0.18,
+        0.53
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Retainer bridge 3",
+      "material": "steel",
+      "loc": [
+        0.41000000000000003,
+        1.43,
+        -0.3
+      ],
+      "dim": [
+        0.13,
+        0.18,
+        0.53
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Retainer bridge 4",
+      "material": "steel",
+      "loc": [
+        0.82,
+        1.43,
+        -0.3
+      ],
+      "dim": [
+        0.13,
+        0.18,
+        0.53
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Free check ball",
+      "material": "steel",
+      "loc": [
+        0,
+        -0.54,
+        0
+      ],
+      "radius": 0.74,
+      "animate": {
+        "location": [
+          [
+            0,
+            0,
+            -0.54,
+            0
+          ],
+          [
+            4,
+            0,
+            -0.54,
+            0
+          ],
+          [
+            6,
+            0,
+            0.74,
+            0
+          ],
+          [
+            12.8,
+            0,
+            0.74,
+            0
+          ],
+          [
+            14,
+            0,
+            -0.54,
+            0
+          ],
+          [
+            19.7,
+            0,
+            -0.54,
+            0
+          ],
+          [
+            21,
+            0,
+            0.74,
+            0
+          ],
+          [
+            24,
+            0,
+            0.74,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Forward flow -0.91",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          0,
+          -4.18,
+          0.05
+        ],
+        [
+          0,
+          -1.32,
+          0.05
+        ],
+        [
+          -0.91,
+          -0.25,
+          0.08
+        ],
+        [
+          -0.91,
+          0.95,
+          0.08
+        ],
+        [
+          0,
+          2.2,
+          0.05
+        ],
+        [
+          0,
+          4.15,
+          0.05
+        ]
+      ],
+      "radius": 0.032,
+      "visible": [
+        [
+          6,
+          12.8
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker -0.91 0",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker -0.91 0",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker -0.91 1",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.2
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker -0.91 1",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.2
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker -0.91 2",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.4
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker -0.91 2",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.4
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker -0.91 3",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.6
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker -0.91 3",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.6
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker -0.91 4",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.8
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker -0.91 4",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            -0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            -0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.8
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Forward flow 0.91",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          0,
+          -4.18,
+          0.05
+        ],
+        [
+          0,
+          -1.32,
+          0.05
+        ],
+        [
+          0.91,
+          -0.25,
+          0.08
+        ],
+        [
+          0.91,
+          0.95,
+          0.08
+        ],
+        [
+          0,
+          2.2,
+          0.05
+        ],
+        [
+          0,
+          4.15,
+          0.05
+        ]
+      ],
+      "radius": 0.032,
+      "visible": [
+        [
+          6,
+          12.8
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker 0.91 0",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker 0.91 0",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker 0.91 1",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.2
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker 0.91 1",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.2
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker 0.91 2",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.4
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker 0.91 2",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.4
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker 0.91 3",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.6
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker 0.91 3",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.6
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Forward marker 0.91 4",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 6,
+        "end": 12.8,
+        "cycles": 2,
+        "phase": 0.8
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Recap marker 0.91 4",
+      "material": "cyan",
+      "loc": [
+        0,
+        -4.18,
+        0.05
+      ],
+      "radius": 0.085,
+      "travel": {
+        "points": [
+          [
+            0,
+            -4.18,
+            0.05
+          ],
+          [
+            0,
+            -1.32,
+            0.05
+          ],
+          [
+            0.91,
+            -0.25,
+            0.08
+          ],
+          [
+            0.91,
+            0.95,
+            0.08
+          ],
+          [
+            0,
+            2.2,
+            0.05
+          ],
+          [
+            0,
+            4.15,
+            0.05
+          ]
+        ],
+        "start": 21,
+        "end": 24,
+        "cycles": 1,
+        "phase": 0.8
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Reverse pressure path",
+      "material": "amber",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          0,
+          4.15,
+          0.05
+        ],
+        [
+          0,
+          2.1,
+          0.05
+        ],
+        [
+          0.56,
+          0.85,
+          0.1
+        ],
+        [
+          0.52,
+          -0.1,
+          0.1
+        ]
+      ],
+      "radius": 0.04,
+      "visible": [
+        [
+          13.2,
+          19.7
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Reverse marker 0",
+      "material": "amber",
+      "loc": [
+        0,
+        4.15,
+        0.05
+      ],
+      "radius": 0.095,
+      "travel": {
+        "points": [
+          [
+            0,
+            4.15,
+            0.05
+          ],
+          [
+            0,
+            2.1,
+            0.05
+          ],
+          [
+            0.56,
+            0.85,
+            0.1
+          ],
+          [
+            0.52,
+            -0.1,
+            0.1
+          ]
+        ],
+        "start": 13.2,
+        "end": 19.7,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reverse marker 1",
+      "material": "amber",
+      "loc": [
+        0,
+        4.15,
+        0.05
+      ],
+      "radius": 0.095,
+      "travel": {
+        "points": [
+          [
+            0,
+            4.15,
+            0.05
+          ],
+          [
+            0,
+            2.1,
+            0.05
+          ],
+          [
+            0.56,
+            0.85,
+            0.1
+          ],
+          [
+            0.52,
+            -0.1,
+            0.1
+          ]
+        ],
+        "start": 13.2,
+        "end": 19.7,
+        "cycles": 2,
+        "phase": 0.16666666666666666
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reverse marker 2",
+      "material": "amber",
+      "loc": [
+        0,
+        4.15,
+        0.05
+      ],
+      "radius": 0.095,
+      "travel": {
+        "points": [
+          [
+            0,
+            4.15,
+            0.05
+          ],
+          [
+            0,
+            2.1,
+            0.05
+          ],
+          [
+            0.56,
+            0.85,
+            0.1
+          ],
+          [
+            0.52,
+            -0.1,
+            0.1
+          ]
+        ],
+        "start": 13.2,
+        "end": 19.7,
+        "cycles": 2,
+        "phase": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reverse marker 3",
+      "material": "amber",
+      "loc": [
+        0,
+        4.15,
+        0.05
+      ],
+      "radius": 0.095,
+      "travel": {
+        "points": [
+          [
+            0,
+            4.15,
+            0.05
+          ],
+          [
+            0,
+            2.1,
+            0.05
+          ],
+          [
+            0.56,
+            0.85,
+            0.1
+          ],
+          [
+            0.52,
+            -0.1,
+            0.1
+          ]
+        ],
+        "start": 13.2,
+        "end": 19.7,
+        "cycles": 2,
+        "phase": 0.5
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reverse marker 4",
+      "material": "amber",
+      "loc": [
+        0,
+        4.15,
+        0.05
+      ],
+      "radius": 0.095,
+      "travel": {
+        "points": [
+          [
+            0,
+            4.15,
+            0.05
+          ],
+          [
+            0,
+            2.1,
+            0.05
+          ],
+          [
+            0.56,
+            0.85,
+            0.1
+          ],
+          [
+            0.52,
+            -0.1,
+            0.1
+          ]
+        ],
+        "start": 13.2,
+        "end": 19.7,
+        "cycles": 2,
+        "phase": 0.6666666666666666
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reverse marker 5",
+      "material": "amber",
+      "loc": [
+        0,
+        4.15,
+        0.05
+      ],
+      "radius": 0.095,
+      "travel": {
+        "points": [
+          [
+            0,
+            4.15,
+            0.05
+          ],
+          [
+            0,
+            2.1,
+            0.05
+          ],
+          [
+            0.56,
+            0.85,
+            0.1
+          ],
+          [
+            0.52,
+            -0.1,
+            0.1
+          ]
+        ],
+        "start": 13.2,
+        "end": 19.7,
+        "cycles": 2,
+        "phase": 0.8333333333333334
+      }
+    }
+  ],
+  "shots": [
+    [
+      0,
+      [
+        0,
+        0,
+        0
+      ],
+      15.1
+    ],
+    [
+      4,
+      [
+        0,
+        -0.8,
+        0
+      ],
+      8.1
+    ],
+    [
+      8,
+      [
+        0,
+        0.2,
+        0
+      ],
+      13.1
+    ],
+    [
+      13,
+      [
+        0,
+        0.1,
+        0
+      ],
+      10.5
+    ],
+    [
+      18,
+      [
+        0,
+        -0.9,
+        0
+      ],
+      7.8
+    ],
+    [
+      21,
+      [
+        0,
+        0,
+        0
+      ],
+      15.1
+    ]
+  ],
+  "anchors": [
+    [
+      [
+        "INLET",
+        [
+          0,
+          -3.6,
+          0.05
+        ]
+      ],
+      [
+        "VALVE CHAMBER",
+        [
+          0,
+          0.2,
+          0.4
+        ]
+      ]
+    ],
+    [
+      [
+        "SEAT",
+        [
+          0,
+          -1.15,
+          0.02
+        ]
+      ],
+      [
+        "BALL CHAMBER",
+        [
+          0,
+          0.1,
+          0.55
+        ]
+      ]
+    ],
+    [
+      [
+        "FLOW AROUND BALL",
+        [
+          0.91,
+          0.5,
+          0.08
+        ]
+      ],
+      [
+        "OUTLET",
+        [
+          0,
+          3.2,
+          0.05
+        ]
+      ]
+    ],
+    [
+      [
+        "REVERSE PRESSURE",
+        [
+          0,
+          2.8,
+          0.05
+        ]
+      ],
+      [
+        "CHECK BALL",
+        [
+          0,
+          -0.54,
+          0.6
+        ]
+      ]
+    ],
+    [
+      [
+        "SEALED SEAT",
+        [
+          0,
+          -1.04,
+          0.1
+        ]
+      ],
+      [
+        "VALVE BODY",
+        [
+          1.1,
+          -0.3,
+          0
+        ]
+      ]
+    ],
+    [
+      [
+        "FORWARD FLOW",
+        [
+          0,
+          -3.1,
+          0.05
+        ]
+      ],
+      [
+        "OPEN VALVE",
+        [
+          0,
+          0.74,
+          0.6
+        ]
+      ]
+    ]
+  ],
+  "focus": [
+    [
+      [
+        -1.7,
+        -4.5,
+        -1.2
+      ],
+      [
+        1.7,
+        4.5,
+        0.9
+      ]
+    ],
+    [
+      [
+        -1.7,
+        -4.5,
+        -1.2
+      ],
+      [
+        1.7,
+        4.5,
+        0.9
+      ]
+    ],
+    [
+      [
+        -1.7,
+        -4.5,
+        -1.2
+      ],
+      [
+        1.7,
+        4.5,
+        0.9
+      ]
+    ],
+    [
+      [
+        -1.7,
+        -4.5,
+        -1.2
+      ],
+      [
+        1.7,
+        4.5,
+        0.9
+      ]
+    ],
+    [
+      [
+        -1.7,
+        -4.5,
+        -1.2
+      ],
+      [
+        1.7,
+        4.5,
+        0.9
+      ]
+    ],
+    [
+      [
+        -1.7,
+        -4.5,
+        -1.2
+      ],
+      [
+        1.7,
+        4.5,
+        0.9
+      ]
+    ]
+  ]
+}
