@@ -18,7 +18,7 @@ class QueueTests(unittest.TestCase):
         c={(self.d+datetime.timedelta(days=i)).isoformat():[{'id':str(i)}] for i in range(1,5)}
         self.assertEqual(self.pick(c),(None,'APPROVED_BUFFER_FULL'))
     def test_empty(self):
-        for s in self.s.values():s['ready']=True
+        for s in self.s.values():s['attempts']=2
         self.assertEqual(self.pick(),(None,'QUEUE_EMPTY_OR_RETRY_LIMIT'))
     def test_names(self):self.assertNotEqual(names(self.e[0]),names(self.e[1]))
     def test_duplicate(self):
