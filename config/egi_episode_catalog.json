@@ -312,6 +312,54 @@
           }
         }
       }
+    ],
+    "2026-12-08": [
+      {
+        "id": "egi-mosfet-premium-v2",
+        "category": "technology",
+        "renderer": "premium-approved-v2",
+        "title": "How a MOSFET Controls Current With Voltage ⚡ #Shorts",
+        "description": "See how an insulated gate creates a conducting channel in an enhancement-mode N-channel MOSFET, allowing current to flow through a resistive load. Original simplified 3D educational cutaway, not a numerical semiconductor simulation. #MOSFET #Electronics #Engineering #EGI",
+        "tags": [
+          "MOSFET",
+          "electronics",
+          "transistor",
+          "semiconductor",
+          "gate voltage",
+          "engineering",
+          "technology",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-mosfet-premium-v2",
+          "file": "EGI_MOSFET_V2.mp4",
+          "sha256": "8c37947ee35286c604a3ac4877cd7cf53c60f41c8eab4b8c55096bb205ea9fd2",
+          "source_commit": "f414b5363c7f017bfcd9cbe7412429216c53b4e0",
+          "source_run": 47638639250,
+          "source_artifact": 15988412417,
+          "artifact_name": "egi-mosfet-v2-full-preview",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "8c37947ee35286c604a3ac4877cd7cf53c60f41c8eab4b8c55096bb205ea9fd2",
+            "source_commit": "f414b5363c7f017bfcd9cbe7412429216c53b4e0",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted the exact MOSFET MP4 on 8 December 2026 after receiving it and being informed the assistant had not directly listened. AV acceptance relies on the user. Independent exact-file SHA256 matching the artifact manifest, ffprobe, full decode, 720 native frames and narration timing verified. Original procedural NMOS schematic, 174 meshes, established Kokoro narration. Qualitative simplified operation, not numerical simulation."
+          }
+        }
+      }
     ]
   }
 }
