@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "episodes": [
+    {
+      "id": "egi-hall-effect-premium-v2",
+      "slug": "hall_effect",
+      "revision": 1,
+      "title": "HOW THE HALL EFFECT WORKS",
+      "scope": "Simplified Hall plate / symbolic charge and field",
+      "sources": [
+        "https://www.britannica.com/science/Hall-effect"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "How can a tiny chip sense a magnetic field?",
+          "HALL EFFECT"
+        ],
+        [
+          4,
+          8,
+          "Electrons drift through a semiconductor plate.",
+          "ELECTRON DRIFT"
+        ],
+        [
+          8,
+          13,
+          "A magnetic field bends their motion sideways, separating charge.",
+          "CHARGE SEPARATION"
+        ],
+        [
+          13,
+          18,
+          "This separation creates a voltage across the plate.",
+          "HALL VOLTAGE"
+        ],
+        [
+          18,
+          21,
+          "Change the field, and that voltage changes.",
+          "SENSE THE FIELD"
+        ],
+        [
+          21,
+          23,
+          "Magnetism becomes a signal.",
+          "MAGNETISM TO SIGNAL"
+        ]
+      ]
+    },
+    {
+      "id": "egi-rolling-shutter-premium-v2",
+      "slug": "rolling_shutter",
+      "revision": 1,
+      "title": "WHY ROLLING SHUTTER BENDS MOTION",
+      "scope": "Image-plane analogy / short symbolic exposures",
+      "sources": [
+        "https://www.baslerweb.com/en/learning/rolling-shutter/"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "Why do fast moving objects look tilted on some cameras?",
+          "ROLLING SHUTTER"
+        ],
+        [
+          4,
+          8,
+          "A rolling shutter exposes sensor rows at different times.",
+          "ROW BY ROW"
+        ],
+        [
+          8,
+          13,
+          "As the image moves, each row records a different position.",
+          "DIFFERENT SAMPLE TIMES"
+        ],
+        [
+          13,
+          18,
+          "Put the rows together, and a straight object appears slanted.",
+          "MOTION DISTORTION"
+        ],
+        [
+          18,
+          21,
+          "Simultaneous exposure avoids this particular skew.",
+          "GLOBAL SHUTTER"
+        ],
+        [
+          21,
+          23,
+          "Timing changes the picture.",
+          "TIMING CHANGES THE PICTURE"
+        ]
+      ]
+    }
+  ]
+}
