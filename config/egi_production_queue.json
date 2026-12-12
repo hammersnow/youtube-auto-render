@@ -196,6 +196,55 @@
           "MOTION TO DATA"
         ]
       ]
+    },
+    {
+      "id": "egi-eccentric-cam-premium-v2",
+      "slug": "eccentric_cam",
+      "revision": 1,
+      "scene_type": "declarative",
+      "title": "HOW AN ECCENTRIC CAM CONVERTS MOTION",
+      "scope": "Radial eccentric circular cam and vertically guided flat-faced follower, spring return. Prescribed rotation and exact tangent displacement; illustrative scale, no force simulation.",
+      "sources": [
+        "https://www.britannica.com/technology/cam-machine-component"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "How does a spinning shaft create straight line motion?",
+          "ECCENTRIC CAM"
+        ],
+        [
+          4,
+          8,
+          "A circular cam is mounted off center on the shaft.",
+          "OFFSET CENTER"
+        ],
+        [
+          8,
+          13,
+          "As it turns, its outer surface pushes a guided follower upward.",
+          "FOLLOWER RISES"
+        ],
+        [
+          13,
+          18,
+          "A spring keeps the follower against the rotating cam.",
+          "SPRING RETURN"
+        ],
+        [
+          18,
+          21,
+          "Every revolution repeats the same stroke.",
+          "REPEATED STROKE"
+        ],
+        [
+          21,
+          23,
+          "Rotation becomes linear motion.",
+          "ROTATION TO MOTION"
+        ]
+      ]
     }
   ]
 }
