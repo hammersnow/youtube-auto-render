@@ -360,6 +360,189 @@
           }
         }
       }
+    ],
+    "2026-12-12": [
+      {
+        "id": "egi-hall-effect-premium-v2",
+        "category": "technology",
+        "renderer": "premium-approved-v2",
+        "title": "How the Hall Effect Detects Magnetic Fields ⚡ #Shorts",
+        "description": "See how a magnetic field deflects drifting electrons and creates a transverse voltage across a semiconductor plate. Original schematic; field vectors and charge motion are illustrative. #Engineering #Technology #EGI",
+        "tags": [
+          "Hall effect",
+          "magnetic sensor",
+          "electronics",
+          "engineering",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-hall-effect-premium-v2",
+          "file": "EGI_hall_effect_V2.mp4",
+          "sha256": "3bd22d16ba1481bcfe3913edf83ec149582da26c59b09f4e7c1ee32cc69cfba1",
+          "source_commit": "c90faa779dc40d9b92b778d4b7c80cbc4a723183",
+          "source_run": 48002935440,
+          "source_artifact": 16153270569,
+          "artifact_name": "egi-queue-preview-hall_effect-r1",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "3bd22d16ba1481bcfe3913edf83ec149582da26c59b09f4e7c1ee32cc69cfba1",
+            "source_commit": "c90faa779dc40d9b92b778d4b7c80cbc4a723183",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted exact 24-second MP4 on 12 December 2026 (\"İyi hepsi\"), after individual MP4 presentation and disclosure that assistant did not directly listen; AV acceptance is user review. Exact local and archive manifest SHA256 match; full decode, native 1080x1920 30fps 720 frames, H264/AAC, 32 adaptive Cycles/OIDN verified; 174 procedural meshes, final speech-free hold 1.140s. Original source and simplified mechanism reviewed. Kokoro model and af_heart Apache-2.0 repository. Reference: https://www.britannica.com/science/Hall-effect."
+          }
+        }
+      }
+    ],
+    "2026-12-13": [
+      {
+        "id": "egi-rolling-shutter-premium-v2",
+        "category": "technology",
+        "renderer": "premium-approved-v2",
+        "title": "Why Rolling Shutter Bends Moving Objects 📷 #Shorts",
+        "description": "Follow sequential image sensor exposures and see why a moving straight bar appears slanted. Compare simultaneous exposure. Original image-plane analogy; timing is schematic. #Engineering #Technology #EGI",
+        "tags": [
+          "rolling shutter",
+          "global shutter",
+          "CMOS",
+          "camera",
+          "engineering",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-rolling-shutter-premium-v2",
+          "file": "EGI_rolling_shutter_V2.mp4",
+          "sha256": "91c5af4e94fe559eb5270eea59bbfff5943730fdfa9ffe21372238ecebe783b6",
+          "source_commit": "ecab7205670c03510c9e18564845de031a1f8ae8",
+          "source_run": 48004049354,
+          "source_artifact": 16164255419,
+          "artifact_name": "egi-queue-preview-rolling_shutter-r1",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "91c5af4e94fe559eb5270eea59bbfff5943730fdfa9ffe21372238ecebe783b6",
+            "source_commit": "ecab7205670c03510c9e18564845de031a1f8ae8",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted exact 24-second MP4 on 12 December 2026 (\"İyi hepsi\"), after individual MP4 presentation and disclosure that assistant did not directly listen; AV acceptance is user review. Exact local and archive manifest SHA256 match; full decode, native 1080x1920 30fps 720 frames, H264/AAC, 32 adaptive Cycles/OIDN verified; 295 procedural meshes, final speech-free hold 1.139s. Original source and simplified mechanism reviewed. Kokoro model and af_heart Apache-2.0 repository. Reference: https://www.baslerweb.com/en-us/learning/cmos-rolling-shutter-cameras/."
+          }
+        }
+      }
+    ],
+    "2026-12-14": [
+      {
+        "id": "egi-ball-check-valve-premium-v2",
+        "category": "mechanics",
+        "renderer": "premium-approved-v2",
+        "title": "How a Ball Check Valve Stops Backflow ⚙️ #Shorts",
+        "description": "See forward pressure move a ball off its seat and reverse pressure close the opening. Original 3D cutaway with symbolic flow paths, not CFD. #Engineering #Technology #EGI",
+        "tags": [
+          "check valve",
+          "ball valve",
+          "backflow",
+          "fluid mechanics",
+          "engineering",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-ball-check-valve-premium-v2",
+          "file": "EGI_ball_check_valve_V2.mp4",
+          "sha256": "857efe31e657024141146912164417ab56151c10e2c9083a147ed853f62361ae",
+          "source_commit": "ecab7205670c03510c9e18564845de031a1f8ae8",
+          "source_run": 48189124995,
+          "source_artifact": 16240424281,
+          "artifact_name": "egi-queue-preview-ball_check_valve-r1",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "857efe31e657024141146912164417ab56151c10e2c9083a147ed853f62361ae",
+            "source_commit": "ecab7205670c03510c9e18564845de031a1f8ae8",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted exact 24-second MP4 on 12 December 2026 (\"İyi hepsi\"), after individual MP4 presentation and disclosure that assistant did not directly listen; AV acceptance is user review. Exact local and archive manifest SHA256 match; full decode, native 1080x1920 30fps 720 frames, H264/AAC, 32 adaptive Cycles/OIDN verified; 166 procedural meshes, final speech-free hold 1.139s. Original source and simplified mechanism reviewed. Kokoro model and af_heart Apache-2.0 repository. Reference: https://www.okeefecontrols.com/check-valves/."
+          }
+        }
+      }
+    ],
+    "2026-12-15": [
+      {
+        "id": "egi-optical-encoder-premium-v2",
+        "category": "technology",
+        "renderer": "premium-approved-v2",
+        "title": "How an Optical Encoder Counts Rotation ⚡ #Shorts",
+        "description": "Watch a slotted disk gate a light beam into pulses that measure relative rotation. Original single-channel incremental encoder schematic; not an absolute position or direction sensor. #Engineering #Technology #EGI",
+        "tags": [
+          "optical encoder",
+          "incremental encoder",
+          "motion sensor",
+          "robotics",
+          "engineering",
+          "shorts"
+        ],
+        "approved_asset": {
+          "tag": "egi-approved-egi-optical-encoder-premium-v2",
+          "file": "EGI_optical_encoder_V2.mp4",
+          "sha256": "10afeed3b1748fb392e68a960c08331980f747e892176f7ccd44e20aa014d43a",
+          "source_commit": "ecab7205670c03510c9e18564845de031a1f8ae8",
+          "source_run": 48295543202,
+          "source_artifact": 16295292415,
+          "artifact_name": "egi-queue-preview-optical_encoder-r1",
+          "duration_seconds": 24,
+          "fps": 30,
+          "width": 1080,
+          "height": 1920,
+          "native_frames": 720,
+          "review": {
+            "status": "approved",
+            "authority": "user",
+            "reviewed_sha256": "10afeed3b1748fb392e68a960c08331980f747e892176f7ccd44e20aa014d43a",
+            "source_commit": "ecab7205670c03510c9e18564845de031a1f8ae8",
+            "full_visual_review": true,
+            "full_audio_review": true,
+            "technical_accuracy": true,
+            "mobile_readability": true,
+            "originality": true,
+            "rights_cleared": true,
+            "no_p0_p1": true,
+            "premium_v2_or_better": true,
+            "evidence": "User accepted exact 24-second MP4 on 12 December 2026 (\"İyi hepsi\"), after individual MP4 presentation and disclosure that assistant did not directly listen; AV acceptance is user review. Exact local and archive manifest SHA256 match; full decode, native 1080x1920 30fps 720 frames, H264/AAC, 32 adaptive Cycles/OIDN verified; 140 procedural meshes, final speech-free hold 1.145s. Original source and simplified mechanism reviewed. Kokoro model and af_heart Apache-2.0 repository. Reference: https://www.faulhaber.com/en/products/encoders/incremental-encoders/."
+          }
+        }
+      }
     ]
   }
 }
