@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "packs": [
+    {
+      "repository": "aminghaseminia/blender-animation-skill",
+      "commit": "a49faba42745e4ea89f1496f8156f4b82c266f32",
+      "license": "MIT",
+      "mode": "reference-only",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_blob": "ada1bf3528742712f03c5a64e72d0237b6ac03b2"
+        },
+        {
+          "path": "skills/motion-studio/SKILL.md",
+          "upstream_blob": "9c89aed8bfe96f33f0b406f3887cf54261c0ca20"
+        },
+        {
+          "path": "skills/motion-design/SKILL.md",
+          "upstream_blob": "d1c8b5bb9deacfe83270d99888b1853115b33771"
+        }
+      ],
+      "additional_pinned_references": [
+        "https://github.com/aminghaseminia/blender-animation-skill/blob/a49faba42745e4ea89f1496f8156f4b82c266f32/skills/blender-animation/SKILL.md",
+        "https://github.com/aminghaseminia/blender-animation-skill/blob/a49faba42745e4ea89f1496f8156f4b82c266f32/skills/manim-animation/SKILL.md",
+        "https://github.com/aminghaseminia/blender-animation-skill/blob/a49faba42745e4ea89f1496f8156f4b82c266f32/skills/video-composition/SKILL.md",
+        "https://github.com/aminghaseminia/blender-animation-skill/blob/a49faba42745e4ea89f1496f8156f4b82c266f32/skills/remotion-motion-graphics/SKILL.md"
+      ]
+    },
+    {
+      "repository": "utillayer/youtube-agent-skill",
+      "commit": "e0ac1e7476e71bed780a6e2ae19a929e40146c87",
+      "license": "MIT",
+      "mode": "reference-only",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_blob": "19f792092da9d4ae1fae2dcf47ee67fd679daafd"
+        },
+        {
+          "path": "skills/yt-script/SKILL.md",
+          "upstream_blob": "9a559cb1774f9e121222b0a4e241284fa8e692fc"
+        },
+        {
+          "path": "skills/yt-viral/SKILL.md",
+          "upstream_blob": "a454b10c0a783cb3415d35c0bc5ce25f120c34b4"
+        }
+      ],
+      "additional_pinned_references": [
+        "https://github.com/utillayer/youtube-agent-skill/blob/e0ac1e7476e71bed780a6e2ae19a929e40146c87/skills/yt-research/SKILL.md",
+        "https://github.com/utillayer/youtube-agent-skill/blob/e0ac1e7476e71bed780a6e2ae19a929e40146c87/skills/yt-retention/SKILL.md",
+        "https://github.com/utillayer/youtube-agent-skill/blob/e0ac1e7476e71bed780a6e2ae19a929e40146c87/skills/yt-package/SKILL.md",
+        "https://github.com/utillayer/youtube-agent-skill/blob/e0ac1e7476e71bed780a6e2ae19a929e40146c87/skills/yt-seo/SKILL.md"
+      ]
+    },
+    {
+      "repository": "zaddy99999/video-editing-skills",
+      "commit": "e2b8e1c3d1685de0a4f3d00efbf758988244c492",
+      "license": "MIT",
+      "mode": "reference-only",
+      "files": [
+        {
+          "path": "LICENSE",
+          "upstream_blob": "a7cdc618ea2e87c3f8e6c9ed3ee1915d1481d2da"
+        },
+        {
+          "path": "skills/render-qc/SKILL.md",
+          "upstream_blob": "d13fa0965a0f6b5d133e2616d3b04071b04b64af"
+        }
+      ],
+      "additional_pinned_references": [
+        "https://github.com/zaddy99999/video-editing-skills/blob/e2b8e1c3d1685de0a4f3d00efbf758988244c492/skills/audio-polish/SKILL.md",
+        "https://github.com/zaddy99999/video-editing-skills/blob/e2b8e1c3d1685de0a4f3d00efbf758988244c492/skills/captions/SKILL.md",
+        "https://github.com/zaddy99999/video-editing-skills/blob/e2b8e1c3d1685de0a4f3d00efbf758988244c492/skills/hook-overlay/SKILL.md"
+      ]
+    }
+  ]
+}
