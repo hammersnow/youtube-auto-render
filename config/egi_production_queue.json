@@ -196,6 +196,57 @@
           "MOTION TO DATA"
         ]
       ]
+    },
+    {
+      "id": "egi-microwave-door-mesh-premium-v2",
+      "slug": "microwave_door_mesh",
+      "revision": 1,
+      "scene_type": "declarative",
+      "title": "WHY YOUR MICROWAVE WINDOW HAS TINY HOLES",
+      "scope": "Simplified microwave door face and enlarged symbolic side-view screen. Square apertures and wave lengths not to scale; long-wave reflection and light passage are qualitative, not EM simulation or leakage measurement.",
+      "sources": [
+        "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+        "https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html",
+        "https://www.swinburne.edu.my/campus-beyond/why-you-dont-get-cooked-by-your-microwave-oven/"
+      ],
+      "cues": [
+        [
+          0,
+          4,
+          "How can this window let light through, but block microwaves?",
+          "A SEE-THROUGH SHIELD"
+        ],
+        [
+          4,
+          8,
+          "Look closely. A metal screen covers the window.",
+          "TINY METAL OPENINGS"
+        ],
+        [
+          8,
+          13,
+          "Its holes are tiny compared with microwaves, so most energy reflects.",
+          "MICROWAVES REFLECT"
+        ],
+        [
+          13,
+          18,
+          "Visible light has much shorter wavelengths. It can pass through.",
+          "LIGHT PASSES THROUGH"
+        ],
+        [
+          18,
+          21,
+          "Same screen. Two very different wavelengths.",
+          "WAVELENGTH MATTERS"
+        ],
+        [
+          21,
+          23,
+          "That's why you can see inside.",
+          "NOW YOU KNOW"
+        ]
+      ]
     }
   ]
 }
