@@ -1,7 +1,7 @@
 # EGI format lab — 2026-12-13
 
 ## Hypothesis
-Technical explainers may open too abstractly. Metricool returned no video rows for 19 Nov–13 Dec; no causal diagnosis is verified. Keep the English science/engineering identity and Blender V2 + Kokoro standard; test familiar everyday consequences instead of component-name lectures.
+Technical explainers may open too abstractly. No causal diagnosis is verified yet. Use the existing authorized direct YouTube Data/Analytics API workflow (`Inspect Live YouTube Analytics`) as the primary source, not Metricool. Read newest successful job logs with `FRESH_VIDEO_DATA` / `ANALYTICS_PERIOD`; distinguish lifetime counters from the reported 28-day Analytics window. Aggregates alone cannot reconstruct exact 24/48/72h cohorts or stayed-to-watch; label missing fields and data latency explicitly. The independent read-only analytics cron is 08:05 Istanbul; if it is delayed, use the last successful run with its timestamp. Never expose tokens or change OAuth/publisher. Keep the English science/engineering identity and Blender V2 + Kokoro standard; test familiar everyday consequences instead of component-name lectures.
 
 ## Six unique source candidates
 Balance the next six eligible new sources 3/3 across:

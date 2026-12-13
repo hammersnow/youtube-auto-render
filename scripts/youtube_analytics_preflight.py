@@ -21,10 +21,10 @@ if ids:
       "part":"snippet,statistics,contentDetails","id":",".join(ids)}),token)
     videos=vd.get("items",[])
 
-# Analytics: ask per video for last 14 completed calendar days.
+# Analytics: ask per video for last 28 completed calendar days.
 tz=datetime.timezone(datetime.timedelta(hours=3))
-today=datetime.datetime.now(tz).date(); end=today-datetime.timedelta(days=1); start=end-datetime.timedelta(days=13)
-metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained,subscribersLost"
+today=datetime.datetime.now(tz).date(); end=today-datetime.timedelta(days=1); start=end-datetime.timedelta(days=27)
+metrics="views,engagedViews,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,likes,comments,shares,subscribersGained,subscribersLost"
 q={"ids":"channel==MINE","startDate":str(start),"endDate":str(end),"metrics":metrics,
    "dimensions":"video","sort":"-views","maxResults":"50"}
 an=get("https://youtubeanalytics.googleapis.com/v2/reports?"+urllib.parse.urlencode(q),token)
