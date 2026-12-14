@@ -1,0 +1,6634 @@
+{
+  "version": 1,
+  "scope": "Simplified microwave door face and enlarged symbolic side-view screen. Square apertures and wave lengths not to scale; long-wave reflection and light passage are qualitative, not EM simulation or leakage measurement.",
+  "materials": {
+    "floor": {
+      "rgb": [
+        0.025,
+        0.035,
+        0.05
+      ],
+      "metal": 0,
+      "rough": 0.75,
+      "emission": 0
+    },
+    "shell": {
+      "rgb": [
+        0.19,
+        0.24,
+        0.29
+      ],
+      "metal": 0.8,
+      "rough": 0.27,
+      "emission": 0
+    },
+    "frame": {
+      "rgb": [
+        0.038,
+        0.05,
+        0.065
+      ],
+      "metal": 0.6,
+      "rough": 0.25,
+      "emission": 0
+    },
+    "steel": {
+      "rgb": [
+        0.43,
+        0.52,
+        0.59
+      ],
+      "metal": 0.85,
+      "rough": 0.3,
+      "emission": 0
+    },
+    "cavity": {
+      "rgb": [
+        0.08,
+        0.1,
+        0.12
+      ],
+      "metal": 0.55,
+      "rough": 0.5,
+      "emission": 0
+    },
+    "plate": {
+      "rgb": [
+        0.83,
+        0.86,
+        0.83
+      ],
+      "metal": 0.15,
+      "rough": 0.23,
+      "emission": 0
+    },
+    "food": {
+      "rgb": [
+        0.72,
+        0.26,
+        0.07
+      ],
+      "metal": 0,
+      "rough": 0.45,
+      "emission": 0
+    },
+    "button": {
+      "rgb": [
+        0.31,
+        0.38,
+        0.42
+      ],
+      "metal": 0.65,
+      "rough": 0.32,
+      "emission": 0
+    },
+    "cyan": {
+      "rgb": [
+        0.025,
+        0.7,
+        1
+      ],
+      "metal": 0,
+      "rough": 0.28,
+      "emission": 3
+    },
+    "gold": {
+      "rgb": [
+        1,
+        0.45,
+        0.06
+      ],
+      "metal": 0,
+      "rough": 0.32,
+      "emission": 3
+    },
+    "white": {
+      "rgb": [
+        0.8,
+        0.94,
+        1
+      ],
+      "metal": 0,
+      "rough": 0.32,
+      "emission": 2
+    },
+    "black": {
+      "rgb": [
+        0.012,
+        0.016,
+        0.02
+      ],
+      "metal": 0,
+      "rough": 0.4,
+      "emission": 0
+    },
+    "warm": {
+      "rgb": [
+        0.95,
+        0.63,
+        0.25
+      ],
+      "metal": 0,
+      "rough": 0.4,
+      "emission": 0.4
+    }
+  },
+  "objects": [
+    {
+      "kind": "cube",
+      "name": "Studio background",
+      "material": "floor",
+      "loc": [
+        0,
+        0,
+        -2.5
+      ],
+      "dim": [
+        20,
+        20,
+        0.18
+      ],
+      "bevel": 0
+    },
+    {
+      "kind": "cube",
+      "name": "Oven rear housing",
+      "material": "shell",
+      "loc": [
+        0,
+        0,
+        -1.35
+      ],
+      "dim": [
+        5.5,
+        3.6,
+        0.55
+      ],
+      "bevel": 0.12,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Oven inner cavity back",
+      "material": "cavity",
+      "loc": [
+        -0.65,
+        0,
+        -0.96
+      ],
+      "dim": [
+        4.12,
+        2.85,
+        0.2
+      ],
+      "bevel": 0.08,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Cavity -1 horizontal wall",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -1.44,
+        -0.52
+      ],
+      "dim": [
+        4.12,
+        0.16,
+        0.95
+      ],
+      "bevel": 0.03,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Cavity -1 side wall",
+      "material": "steel",
+      "loc": [
+        -2.69,
+        0,
+        -0.52
+      ],
+      "dim": [
+        0.17,
+        2.9,
+        0.95
+      ],
+      "bevel": 0.03,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Door frame horizontal -1",
+      "material": "frame",
+      "loc": [
+        -0.65,
+        -1.57,
+        0.3
+      ],
+      "dim": [
+        4.32,
+        0.25,
+        0.25
+      ],
+      "bevel": 0.06,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Door frame vertical -1",
+      "material": "frame",
+      "loc": [
+        -2.6999999999999997,
+        0,
+        0.3
+      ],
+      "dim": [
+        0.24,
+        3.05,
+        0.25
+      ],
+      "bevel": 0.06,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Cavity 1 horizontal wall",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        1.44,
+        -0.52
+      ],
+      "dim": [
+        4.12,
+        0.16,
+        0.95
+      ],
+      "bevel": 0.03,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Cavity 1 side wall",
+      "material": "steel",
+      "loc": [
+        1.3900000000000001,
+        0,
+        -0.52
+      ],
+      "dim": [
+        0.17,
+        2.9,
+        0.95
+      ],
+      "bevel": 0.03,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Door frame horizontal 1",
+      "material": "frame",
+      "loc": [
+        -0.65,
+        1.57,
+        0.3
+      ],
+      "dim": [
+        4.32,
+        0.25,
+        0.25
+      ],
+      "bevel": 0.06,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Door frame vertical 1",
+      "material": "frame",
+      "loc": [
+        1.4,
+        0,
+        0.3
+      ],
+      "dim": [
+        0.24,
+        3.05,
+        0.25
+      ],
+      "bevel": 0.06,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Control fascia",
+      "material": "frame",
+      "loc": [
+        2.16,
+        0,
+        0.04
+      ],
+      "dim": [
+        1.1,
+        3.28,
+        0.55
+      ],
+      "bevel": 0.1,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Digital display",
+      "material": "black",
+      "loc": [
+        2.16,
+        0.99,
+        0.36
+      ],
+      "dim": [
+        0.83,
+        0.45,
+        0.06
+      ],
+      "bevel": 0.04,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Display segment 0",
+      "material": "cyan",
+      "loc": [
+        1.91,
+        0.99,
+        0.405
+      ],
+      "dim": [
+        0.08,
+        0.12,
+        0.025
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Display segment 1",
+      "material": "cyan",
+      "loc": [
+        2.0749999999999997,
+        0.99,
+        0.405
+      ],
+      "dim": [
+        0.08,
+        0.12,
+        0.025
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Display segment 2",
+      "material": "cyan",
+      "loc": [
+        2.2399999999999998,
+        0.99,
+        0.405
+      ],
+      "dim": [
+        0.08,
+        0.12,
+        0.025
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Display segment 3",
+      "material": "cyan",
+      "loc": [
+        2.405,
+        0.99,
+        0.405
+      ],
+      "dim": [
+        0.08,
+        0.12,
+        0.025
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Control dial",
+      "material": "steel",
+      "loc": [
+        2.16,
+        0.27,
+        0.4
+      ],
+      "radius": 0.29,
+      "depth": 0.2,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Dial inset",
+      "material": "frame",
+      "loc": [
+        2.16,
+        0.27,
+        0.52
+      ],
+      "radius": 0.22,
+      "depth": 0.04,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Key 0-0",
+      "material": "button",
+      "loc": [
+        1.94,
+        -0.35,
+        0.37
+      ],
+      "dim": [
+        0.34,
+        0.24,
+        0.09
+      ],
+      "bevel": 0.035,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Key 0-1",
+      "material": "button",
+      "loc": [
+        2.38,
+        -0.35,
+        0.37
+      ],
+      "dim": [
+        0.34,
+        0.24,
+        0.09
+      ],
+      "bevel": 0.035,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Key 1-0",
+      "material": "button",
+      "loc": [
+        1.94,
+        -0.71,
+        0.37
+      ],
+      "dim": [
+        0.34,
+        0.24,
+        0.09
+      ],
+      "bevel": 0.035,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Key 1-1",
+      "material": "button",
+      "loc": [
+        2.38,
+        -0.71,
+        0.37
+      ],
+      "dim": [
+        0.34,
+        0.24,
+        0.09
+      ],
+      "bevel": 0.035,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Key 2-0",
+      "material": "button",
+      "loc": [
+        1.94,
+        -1.0699999999999998,
+        0.37
+      ],
+      "dim": [
+        0.34,
+        0.24,
+        0.09
+      ],
+      "bevel": 0.035,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Key 2-1",
+      "material": "button",
+      "loc": [
+        2.38,
+        -1.0699999999999998,
+        0.37
+      ],
+      "dim": [
+        0.34,
+        0.24,
+        0.09
+      ],
+      "bevel": 0.035,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Handle grip",
+      "material": "steel",
+      "loc": [
+        1.06,
+        0,
+        0.55
+      ],
+      "dim": [
+        0.14,
+        2.55,
+        0.2
+      ],
+      "bevel": 0.06,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Food plate",
+      "material": "plate",
+      "loc": [
+        -0.75,
+        -0.2,
+        -0.66
+      ],
+      "radius": 0.91,
+      "depth": 0.09,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cyl",
+      "name": "Bowl",
+      "material": "warm",
+      "loc": [
+        -0.75,
+        -0.2,
+        -0.53
+      ],
+      "radius": 0.61,
+      "depth": 0.23,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 0",
+      "material": "food",
+      "loc": [
+        -0.37,
+        -0.2,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 1",
+      "material": "food",
+      "loc": [
+        -0.45890311161478836,
+        0.04425929168088491,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 2",
+      "material": "food",
+      "loc": [
+        -0.6840136924865664,
+        0.17422694614463902,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 3",
+      "material": "food",
+      "loc": [
+        -0.94,
+        0.1290896534380867,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 4",
+      "material": "food",
+      "loc": [
+        -1.1070831958986451,
+        -0.07003234553624585,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 5",
+      "material": "food",
+      "loc": [
+        -1.1070831958986451,
+        -0.3299676544637541,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 6",
+      "material": "food",
+      "loc": [
+        -0.9400000000000002,
+        -0.5290896534380867,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 7",
+      "material": "food",
+      "loc": [
+        -0.6840136924865666,
+        -0.5742269461446391,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Food piece 8",
+      "material": "food",
+      "loc": [
+        -0.4589031116147884,
+        -0.44425929168088507,
+        -0.31
+      ],
+      "radius": 0.18,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 0",
+      "material": "steel",
+      "loc": [
+        -2.61,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 1",
+      "material": "steel",
+      "loc": [
+        -2.4875,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 2",
+      "material": "steel",
+      "loc": [
+        -2.3649999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 3",
+      "material": "steel",
+      "loc": [
+        -2.2424999999999997,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 4",
+      "material": "steel",
+      "loc": [
+        -2.12,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 5",
+      "material": "steel",
+      "loc": [
+        -1.9974999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 6",
+      "material": "steel",
+      "loc": [
+        -1.875,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 7",
+      "material": "steel",
+      "loc": [
+        -1.7525,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 8",
+      "material": "steel",
+      "loc": [
+        -1.63,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 9",
+      "material": "steel",
+      "loc": [
+        -1.5074999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 10",
+      "material": "steel",
+      "loc": [
+        -1.3849999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 11",
+      "material": "steel",
+      "loc": [
+        -1.2625,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 12",
+      "material": "steel",
+      "loc": [
+        -1.14,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 13",
+      "material": "steel",
+      "loc": [
+        -1.0174999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 14",
+      "material": "steel",
+      "loc": [
+        -0.895,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 15",
+      "material": "steel",
+      "loc": [
+        -0.7725,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 16",
+      "material": "steel",
+      "loc": [
+        -0.6499999999999999,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 17",
+      "material": "steel",
+      "loc": [
+        -0.5274999999999999,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 18",
+      "material": "steel",
+      "loc": [
+        -0.4049999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 19",
+      "material": "steel",
+      "loc": [
+        -0.28249999999999975,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 20",
+      "material": "steel",
+      "loc": [
+        -0.1599999999999997,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 21",
+      "material": "steel",
+      "loc": [
+        -0.03750000000000009,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 22",
+      "material": "steel",
+      "loc": [
+        0.08499999999999996,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 23",
+      "material": "steel",
+      "loc": [
+        0.20750000000000002,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 24",
+      "material": "steel",
+      "loc": [
+        0.33000000000000007,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 25",
+      "material": "steel",
+      "loc": [
+        0.4525000000000001,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 26",
+      "material": "steel",
+      "loc": [
+        0.5750000000000002,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 27",
+      "material": "steel",
+      "loc": [
+        0.6975000000000002,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 28",
+      "material": "steel",
+      "loc": [
+        0.8199999999999998,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 29",
+      "material": "steel",
+      "loc": [
+        0.9424999999999999,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 30",
+      "material": "steel",
+      "loc": [
+        1.065,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 31",
+      "material": "steel",
+      "loc": [
+        1.1875,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen vertical 32",
+      "material": "steel",
+      "loc": [
+        1.31,
+        0,
+        0.18
+      ],
+      "dim": [
+        0.025,
+        2.8,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 0",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -1.4,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 1",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -1.2782608695652173,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 2",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -1.1565217391304348,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 3",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -1.034782608695652,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 4",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.9130434782608695,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 5",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.7913043478260869,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 6",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.6695652173913043,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 7",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.5478260869565217,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 8",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.4260869565217391,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 9",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.30434782608695654,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 10",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.18260869565217397,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 11",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        -0.0608695652173914,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 12",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.0608695652173914,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 13",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.18260869565217397,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 14",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.30434782608695654,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 15",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.4260869565217391,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 16",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.5478260869565217,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 17",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.6695652173913045,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 18",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.7913043478260868,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 19",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        0.9130434782608696,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 20",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        1.034782608695652,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 21",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        1.1565217391304348,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 22",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        1.2782608695652171,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Fine door screen horizontal 23",
+      "material": "steel",
+      "loc": [
+        -0.65,
+        1.4,
+        0.18
+      ],
+      "dim": [
+        3.92,
+        0.025,
+        0.045
+      ],
+      "bevel": 0,
+      "visible": [
+        [
+          0,
+          4
+        ],
+        [
+          21,
+          24
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 0",
+      "material": "steel",
+      "loc": [
+        -1.8,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 0",
+      "material": "steel",
+      "loc": [
+        0,
+        -1.8,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 1",
+      "material": "steel",
+      "loc": [
+        -1.5,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 1",
+      "material": "steel",
+      "loc": [
+        0,
+        -1.5,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 2",
+      "material": "steel",
+      "loc": [
+        -1.2000000000000002,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 2",
+      "material": "steel",
+      "loc": [
+        0,
+        -1.2000000000000002,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 3",
+      "material": "steel",
+      "loc": [
+        -0.9000000000000001,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 3",
+      "material": "steel",
+      "loc": [
+        0,
+        -0.9000000000000001,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 4",
+      "material": "steel",
+      "loc": [
+        -0.6000000000000001,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 4",
+      "material": "steel",
+      "loc": [
+        0,
+        -0.6000000000000001,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 5",
+      "material": "steel",
+      "loc": [
+        -0.30000000000000004,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 5",
+      "material": "steel",
+      "loc": [
+        0,
+        -0.30000000000000004,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 6",
+      "material": "steel",
+      "loc": [
+        -2.220446049250313e-16,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 6",
+      "material": "steel",
+      "loc": [
+        0,
+        -2.220446049250313e-16,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 7",
+      "material": "steel",
+      "loc": [
+        0.30000000000000004,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 7",
+      "material": "steel",
+      "loc": [
+        0,
+        0.30000000000000004,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 8",
+      "material": "steel",
+      "loc": [
+        0.5999999999999999,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 8",
+      "material": "steel",
+      "loc": [
+        0,
+        0.5999999999999999,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 9",
+      "material": "steel",
+      "loc": [
+        0.8999999999999997,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 9",
+      "material": "steel",
+      "loc": [
+        0,
+        0.8999999999999997,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 10",
+      "material": "steel",
+      "loc": [
+        1.2,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 10",
+      "material": "steel",
+      "loc": [
+        0,
+        1.2,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 11",
+      "material": "steel",
+      "loc": [
+        1.4999999999999998,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 11",
+      "material": "steel",
+      "loc": [
+        0,
+        1.4999999999999998,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid vertical 12",
+      "material": "steel",
+      "loc": [
+        1.7999999999999996,
+        0,
+        0.22
+      ],
+      "dim": [
+        0.075,
+        3.6,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro grid horizontal 12",
+      "material": "steel",
+      "loc": [
+        0,
+        1.7999999999999996,
+        0.22
+      ],
+      "dim": [
+        3.6,
+        0.075,
+        0.14
+      ],
+      "bevel": 0.012,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 0-0",
+      "material": "cavity",
+      "loc": [
+        -1.5,
+        -1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 0-1",
+      "material": "cavity",
+      "loc": [
+        -1.5,
+        -0.9,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 0-2",
+      "material": "cavity",
+      "loc": [
+        -1.5,
+        -0.30000000000000004,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 0-3",
+      "material": "cavity",
+      "loc": [
+        -1.5,
+        0.2999999999999998,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 0-4",
+      "material": "cavity",
+      "loc": [
+        -1.5,
+        0.8999999999999999,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 0-5",
+      "material": "cavity",
+      "loc": [
+        -1.5,
+        1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 1-0",
+      "material": "cavity",
+      "loc": [
+        -0.9,
+        -1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 1-1",
+      "material": "cavity",
+      "loc": [
+        -0.9,
+        -0.9,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 1-2",
+      "material": "cavity",
+      "loc": [
+        -0.9,
+        -0.30000000000000004,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 1-3",
+      "material": "cavity",
+      "loc": [
+        -0.9,
+        0.2999999999999998,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 1-4",
+      "material": "cavity",
+      "loc": [
+        -0.9,
+        0.8999999999999999,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 1-5",
+      "material": "cavity",
+      "loc": [
+        -0.9,
+        1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 2-0",
+      "material": "cavity",
+      "loc": [
+        -0.30000000000000004,
+        -1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 2-1",
+      "material": "cavity",
+      "loc": [
+        -0.30000000000000004,
+        -0.9,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 2-2",
+      "material": "cavity",
+      "loc": [
+        -0.30000000000000004,
+        -0.30000000000000004,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 2-3",
+      "material": "cavity",
+      "loc": [
+        -0.30000000000000004,
+        0.2999999999999998,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 2-4",
+      "material": "cavity",
+      "loc": [
+        -0.30000000000000004,
+        0.8999999999999999,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 2-5",
+      "material": "cavity",
+      "loc": [
+        -0.30000000000000004,
+        1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 3-0",
+      "material": "cavity",
+      "loc": [
+        0.2999999999999998,
+        -1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 3-1",
+      "material": "cavity",
+      "loc": [
+        0.2999999999999998,
+        -0.9,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 3-2",
+      "material": "cavity",
+      "loc": [
+        0.2999999999999998,
+        -0.30000000000000004,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 3-3",
+      "material": "cavity",
+      "loc": [
+        0.2999999999999998,
+        0.2999999999999998,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 3-4",
+      "material": "cavity",
+      "loc": [
+        0.2999999999999998,
+        0.8999999999999999,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 3-5",
+      "material": "cavity",
+      "loc": [
+        0.2999999999999998,
+        1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 4-0",
+      "material": "cavity",
+      "loc": [
+        0.8999999999999999,
+        -1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 4-1",
+      "material": "cavity",
+      "loc": [
+        0.8999999999999999,
+        -0.9,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 4-2",
+      "material": "cavity",
+      "loc": [
+        0.8999999999999999,
+        -0.30000000000000004,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 4-3",
+      "material": "cavity",
+      "loc": [
+        0.8999999999999999,
+        0.2999999999999998,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 4-4",
+      "material": "cavity",
+      "loc": [
+        0.8999999999999999,
+        0.8999999999999999,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 4-5",
+      "material": "cavity",
+      "loc": [
+        0.8999999999999999,
+        1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 5-0",
+      "material": "cavity",
+      "loc": [
+        1.5,
+        -1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 5-1",
+      "material": "cavity",
+      "loc": [
+        1.5,
+        -0.9,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 5-2",
+      "material": "cavity",
+      "loc": [
+        1.5,
+        -0.30000000000000004,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 5-3",
+      "material": "cavity",
+      "loc": [
+        1.5,
+        0.2999999999999998,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 5-4",
+      "material": "cavity",
+      "loc": [
+        1.5,
+        0.8999999999999999,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Macro backing tile 5-5",
+      "material": "cavity",
+      "loc": [
+        1.5,
+        1.5,
+        -0.72
+      ],
+      "dim": [
+        0.58,
+        0.58,
+        0.13
+      ],
+      "bevel": 0.01,
+      "visible": [
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 0",
+      "material": "steel",
+      "loc": [
+        -2,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 1",
+      "material": "steel",
+      "loc": [
+        -1.75,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 2",
+      "material": "steel",
+      "loc": [
+        -1.5,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 3",
+      "material": "steel",
+      "loc": [
+        -1.25,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 4",
+      "material": "steel",
+      "loc": [
+        -1,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 5",
+      "material": "steel",
+      "loc": [
+        -0.75,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 6",
+      "material": "steel",
+      "loc": [
+        -0.5,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 7",
+      "material": "steel",
+      "loc": [
+        -0.25,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 8",
+      "material": "steel",
+      "loc": [
+        0,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 9",
+      "material": "steel",
+      "loc": [
+        0.25,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 10",
+      "material": "steel",
+      "loc": [
+        0.5,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 11",
+      "material": "steel",
+      "loc": [
+        0.75,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 12",
+      "material": "steel",
+      "loc": [
+        1,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 13",
+      "material": "steel",
+      "loc": [
+        1.25,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 14",
+      "material": "steel",
+      "loc": [
+        1.5,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 15",
+      "material": "steel",
+      "loc": [
+        1.75,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge section 16",
+      "material": "steel",
+      "loc": [
+        2,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.16,
+        0.23,
+        0.28
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen edge top border",
+      "material": "frame",
+      "loc": [
+        0,
+        0,
+        -0.2
+      ],
+      "dim": [
+        4.3,
+        0.32,
+        0.16
+      ],
+      "bevel": 0.02,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen support 0",
+      "material": "steel",
+      "loc": [
+        -2.16,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.18,
+        0.52,
+        0.4
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "cube",
+      "name": "Screen support 1",
+      "material": "steel",
+      "loc": [
+        2.16,
+        0,
+        0.12
+      ],
+      "dim": [
+        0.18,
+        0.52,
+        0.4
+      ],
+      "bevel": 0.025,
+      "visible": [
+        [
+          8,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "tube",
+      "name": "Incident microwave schematic",
+      "material": "gold",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          -0.92,
+          -2.7,
+          0.31
+        ],
+        [
+          -0.846410531261045,
+          -2.6297222222222225,
+          0.31
+        ],
+        [
+          -0.7763097910081622,
+          -2.5594444444444444,
+          0.31
+        ],
+        [
+          -0.7130211141370351,
+          -2.4891666666666667,
+          0.31
+        ],
+        [
+          -0.6595448893395475,
+          -2.418888888888889,
+          0.31
+        ],
+        [
+          -0.6184163167194046,
+          -2.3486111111111114,
+          0.31
+        ],
+        [
+          -0.5915852190617168,
+          -2.2783333333333333,
+          0.31
+        ],
+        [
+          -0.5803236046621684,
+          -2.2080555555555557,
+          0.31
+        ],
+        [
+          -0.5851653639758492,
+          -2.137777777777778,
+          0.31
+        ],
+        [
+          -0.6058809589461625,
+          -2.0675,
+          0.31
+        ],
+        [
+          -0.6414883049417428,
+          -1.9972222222222222,
+          0.31
+        ],
+        [
+          -0.6902993294106756,
+          -1.9269444444444446,
+          0.31
+        ],
+        [
+          -0.7499999999999999,
+          -1.856666666666667,
+          0.31
+        ],
+        [
+          -0.8177600281685471,
+          -1.786388888888889,
+          0.31
+        ],
+        [
+          -0.8903670474657962,
+          -1.7161111111111111,
+          0.31
+        ],
+        [
+          -0.9643789053548176,
+          -1.6458333333333333,
+          0.31
+        ],
+        [
+          -1.0362868487307273,
+          -1.5755555555555556,
+          0.31
+        ],
+        [
+          -1.1026818668379201,
+          -1.505277777777778,
+          0.31
+        ],
+        [
+          -1.1604163056034262,
+          -1.435,
+          0.31
+        ],
+        [
+          -1.206753091576381,
+          -1.3647222222222222,
+          0.31
+        ],
+        [
+          -1.239495491067209,
+          -1.2944444444444445,
+          0.31
+        ],
+        [
+          -1.2570912528670957,
+          -1.2241666666666666,
+          0.31
+        ],
+        [
+          -1.2587061973511935,
+          -1.1538888888888887,
+          0.31
+        ],
+        [
+          -1.2442637632543971,
+          -1.0836111111111113,
+          0.31
+        ],
+        [
+          -1.2144486372867094,
+          -1.0133333333333334,
+          0.31
+        ],
+        [
+          -1.1706742945154422,
+          -0.9430555555555555,
+          0.31
+        ],
+        [
+          -1.1150159883593558,
+          -0.8727777777777779,
+          0.31
+        ],
+        [
+          -1.0501123670041308,
+          -0.8025,
+          0.31
+        ],
+        [
+          -0.9790403804067563,
+          -0.7322222222222221,
+          0.31
+        ],
+        [
+          -0.9051694082957858,
+          -0.6619444444444444,
+          0.31
+        ],
+        [
+          -0.8320015246651429,
+          -0.5916666666666663,
+          0.31
+        ],
+        [
+          -0.7630054715000885,
+          -0.5213888888888887,
+          0.31
+        ],
+        [
+          -0.701452212706577,
+          -0.451111111111111,
+          0.31
+        ],
+        [
+          -0.6502598643009802,
+          -0.38083333333333336,
+          0.31
+        ],
+        [
+          -0.6118553524075392,
+          -0.3105555555555557,
+          0.31
+        ],
+        [
+          -0.5880593575792227,
+          -0.2402777777777776,
+          0.31
+        ],
+        [
+          -0.5800000000000001,
+          -0.16999999999999993,
+          0.31
+        ]
+      ],
+      "radius": 0.06,
+      "visible": [
+        [
+          8,
+          13
+        ],
+        [
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "tube",
+      "name": "Reflected microwave schematic",
+      "material": "gold",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          0.8,
+          -0.17,
+          0.31
+        ],
+        [
+          0.7264105312610452,
+          -0.2402777777777778,
+          0.31
+        ],
+        [
+          0.6563097910081623,
+          -0.3105555555555556,
+          0.31
+        ],
+        [
+          0.593021114137035,
+          -0.38083333333333336,
+          0.31
+        ],
+        [
+          0.5395448893395476,
+          -0.45111111111111113,
+          0.31
+        ],
+        [
+          0.49841631671940473,
+          -0.5213888888888889,
+          0.31
+        ],
+        [
+          0.4715852190617168,
+          -0.5916666666666667,
+          0.31
+        ],
+        [
+          0.4603236046621684,
+          -0.6619444444444446,
+          0.31
+        ],
+        [
+          0.46516536397584923,
+          -0.7322222222222223,
+          0.31
+        ],
+        [
+          0.48588095894616257,
+          -0.8025000000000001,
+          0.31
+        ],
+        [
+          0.5214883049417428,
+          -0.8727777777777779,
+          0.31
+        ],
+        [
+          0.5702993294106755,
+          -0.9430555555555558,
+          0.31
+        ],
+        [
+          0.6299999999999999,
+          -1.0133333333333334,
+          0.31
+        ],
+        [
+          0.697760028168547,
+          -1.083611111111111,
+          0.31
+        ],
+        [
+          0.7703670474657962,
+          -1.153888888888889,
+          0.31
+        ],
+        [
+          0.8443789053548177,
+          -1.2241666666666668,
+          0.31
+        ],
+        [
+          0.9162868487307272,
+          -1.2944444444444445,
+          0.31
+        ],
+        [
+          0.9826818668379201,
+          -1.3647222222222222,
+          0.31
+        ],
+        [
+          1.0404163056034261,
+          -1.435,
+          0.31
+        ],
+        [
+          1.086753091576381,
+          -1.505277777777778,
+          0.31
+        ],
+        [
+          1.1194954910672088,
+          -1.5755555555555556,
+          0.31
+        ],
+        [
+          1.1370912528670956,
+          -1.6458333333333335,
+          0.31
+        ],
+        [
+          1.1387061973511936,
+          -1.7161111111111114,
+          0.31
+        ],
+        [
+          1.1242637632543975,
+          -1.7863888888888888,
+          0.31
+        ],
+        [
+          1.0944486372867095,
+          -1.8566666666666667,
+          0.31
+        ],
+        [
+          1.0506742945154424,
+          -1.9269444444444446,
+          0.31
+        ],
+        [
+          0.9950159883593561,
+          -1.9972222222222222,
+          0.31
+        ],
+        [
+          0.9301123670041308,
+          -2.0675000000000003,
+          0.31
+        ],
+        [
+          0.8590403804067565,
+          -2.137777777777778,
+          0.31
+        ],
+        [
+          0.7851694082957863,
+          -2.2080555555555557,
+          0.31
+        ],
+        [
+          0.7120015246651425,
+          -2.2783333333333338,
+          0.31
+        ],
+        [
+          0.6430054715000885,
+          -2.3486111111111114,
+          0.31
+        ],
+        [
+          0.581452212706577,
+          -2.418888888888889,
+          0.31
+        ],
+        [
+          0.5302598643009802,
+          -2.4891666666666667,
+          0.31
+        ],
+        [
+          0.491855352407539,
+          -2.5594444444444444,
+          0.31
+        ],
+        [
+          0.46805935757922273,
+          -2.6297222222222225,
+          0.31
+        ],
+        [
+          0.46,
+          -2.7,
+          0.31
+        ]
+      ],
+      "radius": 0.06,
+      "visible": [
+        [
+          9,
+          13
+        ],
+        [
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Incident marker 0",
+      "material": "gold",
+      "loc": [
+        -0.92,
+        -2.7,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.92,
+            -2.7,
+            0.41
+          ],
+          [
+            -0.92,
+            -0.17,
+            0.41
+          ]
+        ],
+        "start": 8,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Incident marker 1",
+      "material": "gold",
+      "loc": [
+        -0.92,
+        -2.7,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.92,
+            -2.7,
+            0.41
+          ],
+          [
+            -0.92,
+            -0.17,
+            0.41
+          ]
+        ],
+        "start": 8,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0.25
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Incident marker 2",
+      "material": "gold",
+      "loc": [
+        -0.92,
+        -2.7,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.92,
+            -2.7,
+            0.41
+          ],
+          [
+            -0.92,
+            -0.17,
+            0.41
+          ]
+        ],
+        "start": 8,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0.5
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Incident marker 3",
+      "material": "gold",
+      "loc": [
+        -0.92,
+        -2.7,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.92,
+            -2.7,
+            0.41
+          ],
+          [
+            -0.92,
+            -0.17,
+            0.41
+          ]
+        ],
+        "start": 8,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0.75
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reflected marker 0",
+      "material": "gold",
+      "loc": [
+        0.8,
+        -0.17,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.8,
+            -0.17,
+            0.41
+          ],
+          [
+            0.8,
+            -2.7,
+            0.41
+          ]
+        ],
+        "start": 9,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reflected marker 1",
+      "material": "gold",
+      "loc": [
+        0.8,
+        -0.17,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.8,
+            -0.17,
+            0.41
+          ],
+          [
+            0.8,
+            -2.7,
+            0.41
+          ]
+        ],
+        "start": 9,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0.25
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reflected marker 2",
+      "material": "gold",
+      "loc": [
+        0.8,
+        -0.17,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.8,
+            -0.17,
+            0.41
+          ],
+          [
+            0.8,
+            -2.7,
+            0.41
+          ]
+        ],
+        "start": 9,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0.5
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Reflected marker 3",
+      "material": "gold",
+      "loc": [
+        0.8,
+        -0.17,
+        0.41
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.8,
+            -0.17,
+            0.41
+          ],
+          [
+            0.8,
+            -2.7,
+            0.41
+          ]
+        ],
+        "start": 9,
+        "end": 13,
+        "cycles": 2,
+        "phase": 0.75
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Visible light ray 0",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          -1.875,
+          -2.7,
+          0.31
+        ],
+        [
+          -1.8543168000357877,
+          -2.5500000000000003,
+          0.31
+        ],
+        [
+          -1.9015898093313297,
+          -2.4000000000000004,
+          0.31
+        ],
+        [
+          -1.8615,
+          -2.25,
+          0.31
+        ],
+        [
+          -1.865765456130207,
+          -2.1,
+          0.31
+        ],
+        [
+          -1.9003717007612195,
+          -1.9500000000000002,
+          0.31
+        ],
+        [
+          -1.8516173140978203,
+          -1.8000000000000003,
+          0.31
+        ],
+        [
+          -1.8796885007970072,
+          -1.6500000000000001,
+          0.31
+        ],
+        [
+          -1.8923552654615365,
+          -1.5000000000000002,
+          0.31
+        ],
+        [
+          -1.848,
+          -1.35,
+          0.31
+        ],
+        [
+          -1.8923552654615365,
+          -1.2,
+          0.31
+        ],
+        [
+          -1.879688500797007,
+          -1.05,
+          0.31
+        ],
+        [
+          -1.8516173140978203,
+          -0.9000000000000001,
+          0.31
+        ],
+        [
+          -1.9003717007612195,
+          -0.75,
+          0.31
+        ],
+        [
+          -1.8657654561302068,
+          -0.6000000000000001,
+          0.31
+        ],
+        [
+          -1.8615000000000002,
+          -0.44999999999999973,
+          0.31
+        ],
+        [
+          -1.9015898093313297,
+          -0.30000000000000027,
+          0.31
+        ],
+        [
+          -1.8543168000357875,
+          -0.1499999999999999,
+          0.31
+        ],
+        [
+          -1.875,
+          0,
+          0.31
+        ],
+        [
+          -1.8956831999642123,
+          0.1499999999999999,
+          0.31
+        ],
+        [
+          -1.8484101906686703,
+          0.30000000000000027,
+          0.31
+        ],
+        [
+          -1.8885,
+          0.4500000000000002,
+          0.31
+        ],
+        [
+          -1.884234543869793,
+          0.6000000000000001,
+          0.31
+        ],
+        [
+          -1.8496282992387805,
+          0.75,
+          0.31
+        ],
+        [
+          -1.89838268590218,
+          0.8999999999999999,
+          0.31
+        ],
+        [
+          -1.8703114992029928,
+          1.0499999999999998,
+          0.31
+        ],
+        [
+          -1.8576447345384635,
+          1.2000000000000002,
+          0.31
+        ],
+        [
+          -1.902,
+          1.3500000000000005,
+          0.31
+        ],
+        [
+          -1.8576447345384635,
+          1.5,
+          0.31
+        ],
+        [
+          -1.870311499202993,
+          1.6500000000000004,
+          0.31
+        ],
+        [
+          -1.8983826859021797,
+          1.8000000000000007,
+          0.31
+        ],
+        [
+          -1.8496282992387805,
+          1.9500000000000002,
+          0.31
+        ],
+        [
+          -1.8842345438697932,
+          2.0999999999999996,
+          0.31
+        ],
+        [
+          -1.8885,
+          2.25,
+          0.31
+        ],
+        [
+          -1.8484101906686703,
+          2.4000000000000004,
+          0.31
+        ],
+        [
+          -1.8956831999642123,
+          2.55,
+          0.31
+        ],
+        [
+          -1.875,
+          2.7,
+          0.31
+        ]
+      ],
+      "radius": 0.028,
+      "visible": [
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 0-0",
+      "material": "white",
+      "loc": [
+        -1.875,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -1.875,
+            -2.7,
+            0.42
+          ],
+          [
+            -1.875,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 0-1",
+      "material": "white",
+      "loc": [
+        -1.875,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -1.875,
+            -2.7,
+            0.42
+          ],
+          [
+            -1.875,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 0-2",
+      "material": "white",
+      "loc": [
+        -1.875,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -1.875,
+            -2.7,
+            0.42
+          ],
+          [
+            -1.875,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.6666666666666666
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Visible light ray 1",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          -1.125,
+          -2.7,
+          0.31
+        ],
+        [
+          -1.1043168000357877,
+          -2.5500000000000003,
+          0.31
+        ],
+        [
+          -1.1515898093313297,
+          -2.4000000000000004,
+          0.31
+        ],
+        [
+          -1.1115,
+          -2.25,
+          0.31
+        ],
+        [
+          -1.115765456130207,
+          -2.1,
+          0.31
+        ],
+        [
+          -1.1503717007612195,
+          -1.9500000000000002,
+          0.31
+        ],
+        [
+          -1.1016173140978203,
+          -1.8000000000000003,
+          0.31
+        ],
+        [
+          -1.1296885007970072,
+          -1.6500000000000001,
+          0.31
+        ],
+        [
+          -1.1423552654615365,
+          -1.5000000000000002,
+          0.31
+        ],
+        [
+          -1.098,
+          -1.35,
+          0.31
+        ],
+        [
+          -1.1423552654615365,
+          -1.2,
+          0.31
+        ],
+        [
+          -1.129688500797007,
+          -1.05,
+          0.31
+        ],
+        [
+          -1.1016173140978203,
+          -0.9000000000000001,
+          0.31
+        ],
+        [
+          -1.1503717007612195,
+          -0.75,
+          0.31
+        ],
+        [
+          -1.1157654561302068,
+          -0.6000000000000001,
+          0.31
+        ],
+        [
+          -1.1115000000000002,
+          -0.44999999999999973,
+          0.31
+        ],
+        [
+          -1.1515898093313297,
+          -0.30000000000000027,
+          0.31
+        ],
+        [
+          -1.1043168000357875,
+          -0.1499999999999999,
+          0.31
+        ],
+        [
+          -1.125,
+          0,
+          0.31
+        ],
+        [
+          -1.1456831999642123,
+          0.1499999999999999,
+          0.31
+        ],
+        [
+          -1.0984101906686703,
+          0.30000000000000027,
+          0.31
+        ],
+        [
+          -1.1385,
+          0.4500000000000002,
+          0.31
+        ],
+        [
+          -1.134234543869793,
+          0.6000000000000001,
+          0.31
+        ],
+        [
+          -1.0996282992387805,
+          0.75,
+          0.31
+        ],
+        [
+          -1.14838268590218,
+          0.8999999999999999,
+          0.31
+        ],
+        [
+          -1.1203114992029928,
+          1.0499999999999998,
+          0.31
+        ],
+        [
+          -1.1076447345384635,
+          1.2000000000000002,
+          0.31
+        ],
+        [
+          -1.152,
+          1.3500000000000005,
+          0.31
+        ],
+        [
+          -1.1076447345384635,
+          1.5,
+          0.31
+        ],
+        [
+          -1.120311499202993,
+          1.6500000000000004,
+          0.31
+        ],
+        [
+          -1.1483826859021797,
+          1.8000000000000007,
+          0.31
+        ],
+        [
+          -1.0996282992387805,
+          1.9500000000000002,
+          0.31
+        ],
+        [
+          -1.1342345438697932,
+          2.0999999999999996,
+          0.31
+        ],
+        [
+          -1.1385,
+          2.25,
+          0.31
+        ],
+        [
+          -1.0984101906686703,
+          2.4000000000000004,
+          0.31
+        ],
+        [
+          -1.1456831999642123,
+          2.55,
+          0.31
+        ],
+        [
+          -1.125,
+          2.7,
+          0.31
+        ]
+      ],
+      "radius": 0.028,
+      "visible": [
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 1-0",
+      "material": "white",
+      "loc": [
+        -1.125,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -1.125,
+            -2.7,
+            0.42
+          ],
+          [
+            -1.125,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 1-1",
+      "material": "white",
+      "loc": [
+        -1.125,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -1.125,
+            -2.7,
+            0.42
+          ],
+          [
+            -1.125,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 1-2",
+      "material": "white",
+      "loc": [
+        -1.125,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -1.125,
+            -2.7,
+            0.42
+          ],
+          [
+            -1.125,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.6666666666666666
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Visible light ray 2",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          -0.375,
+          -2.7,
+          0.31
+        ],
+        [
+          -0.3543168000357876,
+          -2.5500000000000003,
+          0.31
+        ],
+        [
+          -0.4015898093313296,
+          -2.4000000000000004,
+          0.31
+        ],
+        [
+          -0.3615,
+          -2.25,
+          0.31
+        ],
+        [
+          -0.36576545613020695,
+          -2.1,
+          0.31
+        ],
+        [
+          -0.40037170076121953,
+          -1.9500000000000002,
+          0.31
+        ],
+        [
+          -0.35161731409782016,
+          -1.8000000000000003,
+          0.31
+        ],
+        [
+          -0.37968850079700717,
+          -1.6500000000000001,
+          0.31
+        ],
+        [
+          -0.39235526546153654,
+          -1.5000000000000002,
+          0.31
+        ],
+        [
+          -0.348,
+          -1.35,
+          0.31
+        ],
+        [
+          -0.3923552654615366,
+          -1.2,
+          0.31
+        ],
+        [
+          -0.37968850079700706,
+          -1.05,
+          0.31
+        ],
+        [
+          -0.35161731409782016,
+          -0.9000000000000001,
+          0.31
+        ],
+        [
+          -0.40037170076121953,
+          -0.75,
+          0.31
+        ],
+        [
+          -0.3657654561302069,
+          -0.6000000000000001,
+          0.31
+        ],
+        [
+          -0.36150000000000015,
+          -0.44999999999999973,
+          0.31
+        ],
+        [
+          -0.4015898093313296,
+          -0.30000000000000027,
+          0.31
+        ],
+        [
+          -0.3543168000357876,
+          -0.1499999999999999,
+          0.31
+        ],
+        [
+          -0.37500000000000006,
+          0,
+          0.31
+        ],
+        [
+          -0.39568319996421236,
+          0.1499999999999999,
+          0.31
+        ],
+        [
+          -0.34841019066867035,
+          0.30000000000000027,
+          0.31
+        ],
+        [
+          -0.3885000000000001,
+          0.4500000000000002,
+          0.31
+        ],
+        [
+          -0.3842345438697929,
+          0.6000000000000001,
+          0.31
+        ],
+        [
+          -0.34962829923878047,
+          0.75,
+          0.31
+        ],
+        [
+          -0.39838268590217984,
+          0.8999999999999999,
+          0.31
+        ],
+        [
+          -0.37031149920299283,
+          1.0499999999999998,
+          0.31
+        ],
+        [
+          -0.35764473453846346,
+          1.2000000000000002,
+          0.31
+        ],
+        [
+          -0.402,
+          1.3500000000000005,
+          0.31
+        ],
+        [
+          -0.35764473453846335,
+          1.5,
+          0.31
+        ],
+        [
+          -0.370311499202993,
+          1.6500000000000004,
+          0.31
+        ],
+        [
+          -0.3983826859021797,
+          1.8000000000000007,
+          0.31
+        ],
+        [
+          -0.3496282992387804,
+          1.9500000000000002,
+          0.31
+        ],
+        [
+          -0.38423454386979305,
+          2.0999999999999996,
+          0.31
+        ],
+        [
+          -0.3885000000000001,
+          2.25,
+          0.31
+        ],
+        [
+          -0.3484101906686704,
+          2.4000000000000004,
+          0.31
+        ],
+        [
+          -0.39568319996421236,
+          2.55,
+          0.31
+        ],
+        [
+          -0.3749999999999999,
+          2.7,
+          0.31
+        ]
+      ],
+      "radius": 0.028,
+      "visible": [
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 2-0",
+      "material": "white",
+      "loc": [
+        -0.375,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.375,
+            -2.7,
+            0.42
+          ],
+          [
+            -0.375,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 2-1",
+      "material": "white",
+      "loc": [
+        -0.375,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.375,
+            -2.7,
+            0.42
+          ],
+          [
+            -0.375,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 2-2",
+      "material": "white",
+      "loc": [
+        -0.375,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            -0.375,
+            -2.7,
+            0.42
+          ],
+          [
+            -0.375,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.6666666666666666
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Visible light ray 3",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          0.375,
+          -2.7,
+          0.31
+        ],
+        [
+          0.3956831999642124,
+          -2.5500000000000003,
+          0.31
+        ],
+        [
+          0.3484101906686704,
+          -2.4000000000000004,
+          0.31
+        ],
+        [
+          0.3885,
+          -2.25,
+          0.31
+        ],
+        [
+          0.38423454386979305,
+          -2.1,
+          0.31
+        ],
+        [
+          0.34962829923878047,
+          -1.9500000000000002,
+          0.31
+        ],
+        [
+          0.39838268590217984,
+          -1.8000000000000003,
+          0.31
+        ],
+        [
+          0.37031149920299283,
+          -1.6500000000000001,
+          0.31
+        ],
+        [
+          0.35764473453846346,
+          -1.5000000000000002,
+          0.31
+        ],
+        [
+          0.402,
+          -1.35,
+          0.31
+        ],
+        [
+          0.3576447345384634,
+          -1.2,
+          0.31
+        ],
+        [
+          0.37031149920299294,
+          -1.05,
+          0.31
+        ],
+        [
+          0.39838268590217984,
+          -0.9000000000000001,
+          0.31
+        ],
+        [
+          0.34962829923878047,
+          -0.75,
+          0.31
+        ],
+        [
+          0.3842345438697931,
+          -0.6000000000000001,
+          0.31
+        ],
+        [
+          0.38849999999999985,
+          -0.44999999999999973,
+          0.31
+        ],
+        [
+          0.3484101906686704,
+          -0.30000000000000027,
+          0.31
+        ],
+        [
+          0.3956831999642124,
+          -0.1499999999999999,
+          0.31
+        ],
+        [
+          0.37499999999999994,
+          0,
+          0.31
+        ],
+        [
+          0.35431680003578764,
+          0.1499999999999999,
+          0.31
+        ],
+        [
+          0.40158980933132965,
+          0.30000000000000027,
+          0.31
+        ],
+        [
+          0.3614999999999999,
+          0.4500000000000002,
+          0.31
+        ],
+        [
+          0.3657654561302071,
+          0.6000000000000001,
+          0.31
+        ],
+        [
+          0.40037170076121953,
+          0.75,
+          0.31
+        ],
+        [
+          0.35161731409782016,
+          0.8999999999999999,
+          0.31
+        ],
+        [
+          0.37968850079700717,
+          1.0499999999999998,
+          0.31
+        ],
+        [
+          0.39235526546153654,
+          1.2000000000000002,
+          0.31
+        ],
+        [
+          0.348,
+          1.3500000000000005,
+          0.31
+        ],
+        [
+          0.39235526546153665,
+          1.5,
+          0.31
+        ],
+        [
+          0.379688500797007,
+          1.6500000000000004,
+          0.31
+        ],
+        [
+          0.3516173140978203,
+          1.8000000000000007,
+          0.31
+        ],
+        [
+          0.4003717007612196,
+          1.9500000000000002,
+          0.31
+        ],
+        [
+          0.36576545613020695,
+          2.0999999999999996,
+          0.31
+        ],
+        [
+          0.3614999999999999,
+          2.25,
+          0.31
+        ],
+        [
+          0.4015898093313296,
+          2.4000000000000004,
+          0.31
+        ],
+        [
+          0.35431680003578764,
+          2.55,
+          0.31
+        ],
+        [
+          0.3750000000000001,
+          2.7,
+          0.31
+        ]
+      ],
+      "radius": 0.028,
+      "visible": [
+        [
+          13,
+          18
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 3-0",
+      "material": "white",
+      "loc": [
+        0.375,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.375,
+            -2.7,
+            0.42
+          ],
+          [
+            0.375,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 3-1",
+      "material": "white",
+      "loc": [
+        0.375,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.375,
+            -2.7,
+            0.42
+          ],
+          [
+            0.375,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Light marker 3-2",
+      "material": "white",
+      "loc": [
+        0.375,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            0.375,
+            -2.7,
+            0.42
+          ],
+          [
+            0.375,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 13,
+        "end": 18,
+        "cycles": 2,
+        "phase": 0.6666666666666666
+      }
+    },
+    {
+      "kind": "tube",
+      "name": "Comparison short wavelength",
+      "material": "cyan",
+      "loc": [
+        0,
+        0,
+        0
+      ],
+      "points": [
+        [
+          1.875,
+          -2.7,
+          0.31
+        ],
+        [
+          1.8964492444073313,
+          -2.5500000000000003,
+          0.31
+        ],
+        [
+          1.8474253829156582,
+          -2.4000000000000004,
+          0.31
+        ],
+        [
+          1.889,
+          -2.25,
+          0.31
+        ],
+        [
+          1.8845765640131187,
+          -2.1,
+          0.31
+        ],
+        [
+          1.8486886066179946,
+          -1.9500000000000002,
+          0.31
+        ],
+        [
+          1.8992487113059642,
+          -1.8000000000000003,
+          0.31
+        ],
+        [
+          1.870137851025326,
+          -1.6500000000000001,
+          0.31
+        ],
+        [
+          1.8570019469287768,
+          -1.5000000000000002,
+          0.31
+        ],
+        [
+          1.903,
+          -1.35,
+          0.31
+        ],
+        [
+          1.8570019469287768,
+          -1.2,
+          0.31
+        ],
+        [
+          1.870137851025326,
+          -1.05,
+          0.31
+        ],
+        [
+          1.8992487113059642,
+          -0.9000000000000001,
+          0.31
+        ],
+        [
+          1.8486886066179946,
+          -0.75,
+          0.31
+        ],
+        [
+          1.8845765640131187,
+          -0.6000000000000001,
+          0.31
+        ],
+        [
+          1.8889999999999998,
+          -0.44999999999999973,
+          0.31
+        ],
+        [
+          1.8474253829156582,
+          -0.30000000000000027,
+          0.31
+        ],
+        [
+          1.8964492444073313,
+          -0.1499999999999999,
+          0.31
+        ],
+        [
+          1.875,
+          0,
+          0.31
+        ],
+        [
+          1.8535507555926687,
+          0.1499999999999999,
+          0.31
+        ],
+        [
+          1.9025746170843418,
+          0.30000000000000027,
+          0.31
+        ],
+        [
+          1.861,
+          0.4500000000000002,
+          0.31
+        ],
+        [
+          1.8654234359868813,
+          0.6000000000000001,
+          0.31
+        ],
+        [
+          1.9013113933820054,
+          0.75,
+          0.31
+        ],
+        [
+          1.8507512886940356,
+          0.8999999999999999,
+          0.31
+        ],
+        [
+          1.879862148974674,
+          1.0499999999999998,
+          0.31
+        ],
+        [
+          1.8929980530712232,
+          1.2000000000000002,
+          0.31
+        ],
+        [
+          1.847,
+          1.3500000000000005,
+          0.31
+        ],
+        [
+          1.8929980530712232,
+          1.5,
+          0.31
+        ],
+        [
+          1.8798621489746739,
+          1.6500000000000004,
+          0.31
+        ],
+        [
+          1.8507512886940358,
+          1.8000000000000007,
+          0.31
+        ],
+        [
+          1.9013113933820054,
+          1.9500000000000002,
+          0.31
+        ],
+        [
+          1.8654234359868813,
+          2.0999999999999996,
+          0.31
+        ],
+        [
+          1.8609999999999998,
+          2.25,
+          0.31
+        ],
+        [
+          1.9025746170843418,
+          2.4000000000000004,
+          0.31
+        ],
+        [
+          1.8535507555926687,
+          2.55,
+          0.31
+        ],
+        [
+          1.875,
+          2.7,
+          0.31
+        ]
+      ],
+      "radius": 0.03,
+      "visible": [
+        [
+          18,
+          21
+        ]
+      ]
+    },
+    {
+      "kind": "sphere",
+      "name": "Comparison light marker 0",
+      "material": "white",
+      "loc": [
+        1.875,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            1.875,
+            -2.7,
+            0.42
+          ],
+          [
+            1.875,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 18,
+        "end": 21,
+        "cycles": 2,
+        "phase": 0
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Comparison light marker 1",
+      "material": "white",
+      "loc": [
+        1.875,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            1.875,
+            -2.7,
+            0.42
+          ],
+          [
+            1.875,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 18,
+        "end": 21,
+        "cycles": 2,
+        "phase": 0.3333333333333333
+      }
+    },
+    {
+      "kind": "sphere",
+      "name": "Comparison light marker 2",
+      "material": "white",
+      "loc": [
+        1.875,
+        -2.7,
+        0.42
+      ],
+      "radius": 0.09,
+      "travel": {
+        "points": [
+          [
+            1.875,
+            -2.7,
+            0.42
+          ],
+          [
+            1.875,
+            2.7,
+            0.42
+          ]
+        ],
+        "start": 18,
+        "end": 21,
+        "cycles": 2,
+        "phase": 0.6666666666666666
+      }
+    }
+  ],
+  "shots": [
+    [
+      0,
+      [
+        0,
+        0,
+        0
+      ],
+      12
+    ],
+    [
+      4,
+      [
+        0,
+        0,
+        0
+      ],
+      8.6
+    ],
+    [
+      8,
+      [
+        0,
+        0,
+        0
+      ],
+      11
+    ],
+    [
+      13,
+      [
+        0,
+        0,
+        0
+      ],
+      11
+    ],
+    [
+      18,
+      [
+        0,
+        0,
+        0
+      ],
+      11
+    ],
+    [
+      21,
+      [
+        0,
+        0,
+        0
+      ],
+      12
+    ]
+  ],
+  "anchors": [
+    [
+      [
+        "METAL SCREEN",
+        [
+          -1.2,
+          0.6,
+          0.18
+        ]
+      ]
+    ],
+    [
+      [
+        "TINY OPENINGS",
+        [
+          0.15,
+          0.15,
+          0.22
+        ]
+      ]
+    ],
+    [
+      [
+        "MICROWAVES",
+        [
+          -0.92,
+          -1.45,
+          0.31
+        ]
+      ],
+      [
+        "REFLECTION",
+        [
+          0.8,
+          -0.65,
+          0.31
+        ]
+      ]
+    ],
+    [
+      [
+        "VISIBLE LIGHT",
+        [
+          -0.375,
+          1.7,
+          0.31
+        ]
+      ],
+      [
+        "SCREEN",
+        [
+          0.7,
+          0,
+          0.12
+        ]
+      ]
+    ],
+    [
+      [
+        "LONG WAVE",
+        [
+          -0.92,
+          -1.6,
+          0.31
+        ]
+      ],
+      [
+        "SHORT WAVE",
+        [
+          1.875,
+          1.5,
+          0.31
+        ]
+      ]
+    ],
+    [
+      [
+        "A SEE-THROUGH SHIELD",
+        [
+          -0.9,
+          0.65,
+          0.18
+        ]
+      ]
+    ]
+  ],
+  "focus": [
+    [
+      [
+        -2.75,
+        -1.8,
+        -1.6
+      ],
+      [
+        2.75,
+        1.8,
+        0.7
+      ]
+    ],
+    [
+      [
+        -1.9,
+        -1.9,
+        -0.9
+      ],
+      [
+        1.9,
+        1.9,
+        0.5
+      ]
+    ],
+    [
+      [
+        -2.3,
+        -2.8,
+        -0.4
+      ],
+      [
+        2.3,
+        2.8,
+        0.6
+      ]
+    ],
+    [
+      [
+        -2.3,
+        -2.8,
+        -0.4
+      ],
+      [
+        2.3,
+        2.8,
+        0.6
+      ]
+    ],
+    [
+      [
+        -2.3,
+        -2.8,
+        -0.4
+      ],
+      [
+        2.3,
+        2.8,
+        0.6
+      ]
+    ],
+    [
+      [
+        -2.75,
+        -1.8,
+        -1.6
+      ],
+      [
+        2.75,
+        1.8,
+        0.7
+      ]
+    ]
+  ]
+}
