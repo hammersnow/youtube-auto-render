@@ -56,6 +56,66 @@ def tag(d,text,anchor,y,align):
     d.ellipse((ax-8,ay-8,ax+8,ay+8),fill='#0b1624',outline='#75e6e5',width=3)
     d.rounded_rectangle((x,y,x+w,y+h),radius=13,fill='#142b3c',outline='#75e6e5',width=2)
     d.text((x+20,cy),text,font=font,fill='#f3fbfc',anchor='lm')
+# Opt-in comic layout for the exact pilot revision; no global style changes.
+COMIC=entry['slug']=='microwave_door_mesh' and entry['revision']==2
+INK='#19243a'
+PAPER='#fff2d2'
+ACCENT='#ffc34b'
+if COMIC:
+    # Fixed print grid: stable screen-space texture, no random temporal noise.
+    yy,xx=np.ogrid[:1920,:1080]
+    dot_grid=((xx%14-7)**2+(yy%14-7)**2)<=9
+    del yy,xx
+
+def comic_tag(d,text,anchor,y,align):
+    ax,ay=anchor
+    w=int(d.textlength(text,font=font))+38;h=60
+    x=54 if align=='left' else 954-w
+    edge=x+w if ax>x+w else x if ax<x else max(x+12,min(x+w-12,ax))
+    sy=y+h//2 if ax<x or ax>x+w else (y+h if ay>y+h//2 else y)
+    d.line([(edge,sy),(ax,ay)],fill=INK,width=7)
+    d.ellipse((ax-6,ay-6,ax+6,ay+6),fill=ACCENT,outline=INK,width=3)
+    d.rectangle((x+5,y+5,x+w+5,y+h+5),fill=INK)
+    d.rectangle((x,y,x+w,y+h),fill=PAPER,outline=INK,width=4)
+    d.text((x+19,y+h//2),text,font=font,fill=INK,anchor='lm')
+
+def comic_frame(im,info):
+    # Native full-resolution art, ink contours from color edges, restrained
+    # printed halftone in mid-shadows only. Preserve the wavelength colors.
+    luma=np.asarray(im.convert('L'))
+    edges=im.filter(ImageFilter.GaussianBlur(.85)).filter(ImageFilter.FIND_EDGES)
+    edge=np.asarray(edges).max(axis=2)
+    strength=np.clip((edge.astype(np.float32)-20)/68,0,1)
+    mask=Image.fromarray((strength*218).astype(np.uint8)).filter(ImageFilter.MaxFilter(3))
+    ink=Image.new('RGB',im.size,INK)
+    im=Image.composite(ink,im,mask)
+    dots=dot_grid & (luma>54) & (luma<156)
+    dot_alpha=np.where(dots,np.minimum(66,(156-luma.astype(np.int16))*1.4),0).astype(np.uint8)
+    im=Image.composite(ink,im,Image.fromarray(dot_alpha))
+    d=ImageDraw.Draw(im)
+    d.rectangle((0,0,1080,180),fill=PAPER)
+    d.rectangle((0,1530,1080,1920),fill=PAPER)
+    d.rectangle((30,185,1049,1525),outline=INK,width=8)
+    # Only the border and captions are graphic panels; geometry is unoccluded.
+    d.polygon([(35,28),(305,28),(288,74),(35,74)],fill=INK)
+    d.text((52,51),'EGI / SCIENCE',font=ImageFont.truetype(bold,25),fill=PAPER,anchor='lm')
+    center(d,'WHY TINY HOLES?',128,67,INK)
+    if info['settled']:
+        for k,item in enumerate(sorted(info['labels'],key=lambda x:x['point'][1])):
+            comic_tag(d,item['text'],item['point'],220 if k==0 else 1410,'left' if k==0 else 'right')
+    shot=info['shot']
+    # Short offset ink shadow and slanted caption box, held through each cue.
+    # Never flash or obscure the illustrated mechanism.
+    fill=ACCENT if shot in (0,2,4) else '#c5eef1'
+    panel=[(56,1550),(947,1550),(925,1650),(35,1650)]
+    d.polygon([(x+7,y+8) for x,y in panel],fill=INK)
+    d.polygon(panel,fill=fill)
+    d.line(panel+[panel[0]],fill=INK,width=5,joint='curve')
+    center(d,CUES[shot][3],1600,52,INK)
+    center(d,'SIMPLIFIED SCHEMATIC',1691,27,INK,regular)
+    center(d,'Ekrem Gökberk İşcan',1740,25,INK,regular)
+    return im
+
 frames=sorted(Path('frames').glob('f_*.png'))
 preflight=os.environ.get('EGI_RENDER_MODE','preflight')=='preflight'
 assert len(frames)==(5 if preflight else N),len(frames)
@@ -66,6 +126,11 @@ for p in frames:
     info=data[str(frame)]
     im=Image.open(p).convert('RGB')
     assert im.size==(1080,1920),im.size
+    if COMIC:
+        im=comic_frame(im,info)
+        if preflight:im.save(f'preview/v2-frame-{frame:04d}.jpg',quality=96)
+        else:im.save(f'composed/{frame-1:04d}.png')
+        continue
     box=info['focus'];mask=Image.new('L',im.size,65)
     dm=ImageDraw.Draw(mask)
     dm.rounded_rectangle((max(0,box[0]-100),max(0,box[1]-100),min(1080,box[2]+100),min(1920,box[3]+100)),radius=110,fill=255)
