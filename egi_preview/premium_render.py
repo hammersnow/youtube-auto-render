@@ -14,6 +14,43 @@ else:
     from mathutils import Vector
     d=validate_scene(json.loads((ROOT/'egi_preview/premium_scenes'/f'{slug}.json').read_text()))
     mats={k:b.mat(k,v['rgb'],v['metal'],v['rough'],v['emission']) for k,v in d['materials'].items()}
+    # Scoped experiment: retain the native Cycles pipeline and all other episodes.
+    if slug=='microwave_door_mesh' and e['revision']==2:
+        b.S.view_settings.view_transform='Standard'
+        # Cycles-compatible stepped illustration shading; no Eevee Shader-to-RGB.
+        # A fixed world-space directional key produces coherent bands across meshes.
+        for k,m in mats.items():
+            v=d['materials'][k]
+            if v['emission']>0 or k=='floor':
+                continue
+            nt=m.node_tree
+            n=nt.nodes
+            link=nt.links.new
+            n.clear()
+            geo=n.new('ShaderNodeNewGeometry')
+            dot=n.new('ShaderNodeVectorMath')
+            dot.operation='DOT_PRODUCT'
+            dot.inputs[1].default_value=(-.35,.45,.82)
+            link(geo.outputs['Normal'],dot.inputs[0])
+            ramp=n.new('ShaderNodeValToRGB')
+            ramp.color_ramp.interpolation='CONSTANT'
+            def tone(scale):
+                return (*[min(1,c*scale) for c in v['rgb']],1)
+            els=ramp.color_ramp.elements
+            els[0].position=0.0;els[0].color=tone(.40)
+            els[1].position=.66;els[1].color=tone(1.0)
+            els.new(.26).color=tone(.72)
+            link(dot.outputs['Value'],ramp.inputs['Fac'])
+            ink=n.new('ShaderNodeEmission')
+            link(ramp.outputs['Color'],ink.inputs['Color'])
+            diffuse=n.new('ShaderNodeBsdfDiffuse')
+            diffuse.inputs['Color'].default_value=(*v['rgb'],1)
+            mix=n.new('ShaderNodeMixShader')
+            mix.inputs[0].default_value=.78
+            link(diffuse.outputs[0],mix.inputs[1])
+            link(ink.outputs[0],mix.inputs[2])
+            out=n.new('ShaderNodeOutputMaterial')
+            link(mix.outputs[0],out.inputs['Surface'])
     objs={}
     def make(o):
         k=o['kind'];n=o['name'];p=o.get('loc',[0,0,0]);r=o.get('rot',[0,0,0]);m=mats.get(o.get('material'))
