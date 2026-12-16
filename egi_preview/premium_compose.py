@@ -56,8 +56,9 @@ def tag(d,text,anchor,y,align):
     d.ellipse((ax-8,ay-8,ax+8,ay+8),fill='#0b1624',outline='#75e6e5',width=3)
     d.rounded_rectangle((x,y,x+w,y+h),radius=13,fill='#142b3c',outline='#75e6e5',width=2)
     d.text((x+20,cy),text,font=font,fill='#f3fbfc',anchor='lm')
-# Opt-in comic layout for the exact pilot revision; no global style changes.
-COMIC=entry['slug']=='microwave_door_mesh' and entry['revision']==2
+# Authored declarative comic style; historical r2 stays compatible.
+scene_data=json.loads(Path(f"egi_preview/premium_scenes/{entry['slug']}.json").read_text()) if entry.get('scene_type')=='declarative' else {}
+COMIC=scene_data.get('style')=='comic-v1' or (entry['slug']=='microwave_door_mesh' and entry['revision']==2)
 INK='#19243a'
 PAPER='#fff2d2'
 ACCENT='#ffc34b'
@@ -99,7 +100,7 @@ def comic_frame(im,info):
     # Only the border and captions are graphic panels; geometry is unoccluded.
     d.polygon([(35,28),(305,28),(288,74),(35,74)],fill=INK)
     d.text((52,51),'EGI / SCIENCE',font=ImageFont.truetype(bold,25),fill=PAPER,anchor='lm')
-    center(d,'WHY TINY HOLES?',128,67,INK)
+    center(d,'WHY TINY HOLES?' if entry['slug']=='microwave_door_mesh' else entry['title'],128,67,INK)
     if info['settled']:
         for k,item in enumerate(sorted(info['labels'],key=lambda x:x['point'][1])):
             comic_tag(d,item['text'],item['point'],220 if k==0 else 1410,'left' if k==0 else 'right')

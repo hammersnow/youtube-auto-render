@@ -15,7 +15,7 @@ else:
     d=validate_scene(json.loads((ROOT/'egi_preview/premium_scenes'/f'{slug}.json').read_text()))
     mats={k:b.mat(k,v['rgb'],v['metal'],v['rough'],v['emission']) for k,v in d['materials'].items()}
     # Scoped experiment: retain the native Cycles pipeline and all other episodes.
-    if slug=='microwave_door_mesh' and e['revision']==2:
+    if d.get('style')=='comic-v1' or (slug=='microwave_door_mesh' and e['revision']==2):
         b.S.view_settings.view_transform='Standard'
         # Cycles-compatible stepped illustration shading; no Eevee Shader-to-RGB.
         # A fixed world-space directional key produces coherent bands across meshes.
@@ -92,4 +92,4 @@ else:
                     x.location=along(a['points'],(max(0,min(1,q))*a['cycles']+a['phase'])%1)
                     x.keyframe_insert(data_path='location',frame=f)
                 x.hide_render=not visible;x.keyframe_insert(data_path='hide_render',frame=f)
-    b.finish(d['shots'],d['anchors'],d['focus'],d['scope'])
+    b.finish(d['shots'],d['anchors'],d['focus'],d['scope'],camera_plan=d.get('camera'))

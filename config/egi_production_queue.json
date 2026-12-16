@@ -200,7 +200,7 @@
     {
       "id": "egi-microwave-door-mesh-premium-v2",
       "slug": "microwave_door_mesh",
-      "revision": 2,
+      "revision": 3,
       "scene_type": "declarative",
       "title": "WHY YOUR MICROWAVE WINDOW HAS TINY HOLES",
       "scope": "Simplified microwave door face and enlarged symbolic side-view screen. Square apertures and wave lengths not to scale; long-wave reflection and light passage are qualitative, not EM simulation or leakage measurement.",

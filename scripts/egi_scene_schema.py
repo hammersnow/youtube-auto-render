@@ -8,8 +8,44 @@ def number(v,lo=-30,hi=30):
     return type(v) in (int,float) and math.isfinite(v) and lo<=v<=hi
 def vec(v,n=3,lo=-30,hi=30):
     return isinstance(v,list) and len(v)==n and all(number(x,lo,hi) for x in v)
+def camera_pose(plan,t):
+    """Cut at cue boundaries; smooth only the requested initial movement."""
+    i=max(i for i,start in enumerate(TIMES) if start<=t)
+    beat=plan['beats'][i]
+    move=beat['move']
+    q=min(1,max(0,(t-TIMES[i])/move)) if move else 1
+    q=q*q*(3-2*q)
+    a,b=beat['from'],beat['to']
+    if q==1:return b
+    if q==0:return a
+    return [[x+(y-x)*q for x,y in zip(a[j],b[j])] for j in (0,1)]+[a[2]+(b[2]-a[2])*q]
+
+def validate_camera(plan):
+    need(isinstance(plan,dict) and set(plan)=={'up','beats'},'camera plan')
+    up=plan['up']
+    need(vec(up,3,-1,1) and sum(x*x for x in up)>.5,'camera up')
+    beats=plan['beats']
+    need(isinstance(beats,list) and len(beats)==6,'camera beats')
+    for i,beat in enumerate(beats):
+        need(isinstance(beat,dict) and set(beat)=={'from','to','move'},'camera beat')
+        need(number(beat['move'],0,min(2,([4,8,13,18,21,24][i]-TIMES[i])-1)),'camera movement')
+        for p in (beat['from'],beat['to']):
+            need(isinstance(p,list) and len(p)==3 and vec(p[0]) and vec(p[1]) and number(p[2],3,25),'camera pose')
+            need(sum(x*x for x in p[1])>=25,'camera distance')
+        if beat['move']==0:need(beat['from']==beat['to'],'stationary beat')
+    # Validate every native frame, including interpolation (no zero or parallel basis).
+    for frame in range(720):
+        p,offset,scale=camera_pose(plan,frame/30)
+        a=sum(x*x for x in offset);b=sum(x*x for x in up)
+        dot=sum(x*y for x,y in zip(offset,up))
+        need(a>=25 and dot*dot<a*b*.96,'degenerate camera basis')
+    return plan
+
 def validate_scene(d):
-    need(set(d)=={'version','scope','materials','objects','shots','anchors','focus'} and d['version']==1,'scene schema')
+    required={'version','scope','materials','objects','shots','anchors','focus'}
+    need(required<=set(d)<=required|{'style','camera'} and d['version']==1,'scene schema')
+    if 'style' in d:need(d['style']=='comic-v1','scene style')
+    if 'camera' in d:validate_camera(d['camera'])
     need(isinstance(d['scope'],str) and 10<=len(d['scope'])<=400,'scope')
     mats=d['materials'];need(isinstance(mats,dict) and 1<=len(mats)<=40,'materials')
     for k,v in mats.items():
