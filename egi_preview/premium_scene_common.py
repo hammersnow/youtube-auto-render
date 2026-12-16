@@ -119,7 +119,7 @@ def sphere(name,loc,r,m):
 
 
 
-def finish(shots, anchors, focus, scope):
+def finish(shots, anchors, focus, scope, camera_plan=None):
     # Light rig and tracked shot poses.
     def light(name,loc,energy,size,color):
         d=bpy.data.lights.new(name,'AREA');d.energy=energy;d.shape='DISK';d.size=size;d.color=color
@@ -132,7 +132,21 @@ def finish(shots, anchors, focus, scope):
     
     def smooth(x):x=max(0,min(1,x));return x*x*(3-2*x)
     def shot_index(t):return max(i for i,(a,*_) in enumerate(shots) if a<=t)
+    if camera_plan is not None:
+        from mathutils import Matrix
+        from egi_scene_schema import camera_pose as authored_pose
+        up=Vector(camera_plan['up']).normalized()
     def camera_pose(t):
+        if camera_plan is not None:
+            p,offset,scale=authored_pose(camera_plan,t)
+            p=Vector(p);offset=Vector(offset)
+            back=offset.normalized()
+            right=up.cross(back).normalized()
+            vertical=back.cross(right).normalized()
+            cam.location=p+offset
+            cam.rotation_euler=Matrix((right,vertical,back)).transposed().to_euler()
+            d.ortho_scale=scale
+            return
         i=shot_index(t);start,p,scale=shots[i]
         if i and t-start<.72:
             _,prev,old=shots[i-1];q=smooth((t-start)/.72)
@@ -151,7 +165,7 @@ def finish(shots, anchors, focus, scope):
         t=(f-1)/FPS;S.frame_set(f);bpy.context.view_layer.update();i=shot_index(t)
         lo,hi=focus[i];cs=[project((x,y,z)) for x in (lo[0],hi[0]) for y in (lo[1],hi[1]) for z in (lo[2],hi[2])]
         labels=[{'text':name,'point':project(p)} for name,p in anchors[i]]
-        settled=i==0 or t-shots[i][0]>=.72
+        settled=(t-shots[i][0]>=camera_plan['beats'][i]['move']) if camera_plan is not None else (i==0 or t-shots[i][0]>=.72)
         anchors_data[str(f)]={'t':t,'shot':i,'settled':settled,'labels':labels,'focus':[min(p[0] for p in cs),min(p[1] for p in cs),max(p[0] for p in cs),max(p[1] for p in cs)]}
         if settled:
             for label in labels:
