@@ -200,10 +200,10 @@
     {
       "id": "egi-microwave-door-mesh-premium-v2",
       "slug": "microwave_door_mesh",
-      "revision": 3,
+      "revision": 4,
       "scene_type": "declarative",
       "title": "WHY YOUR MICROWAVE WINDOW HAS TINY HOLES",
-      "scope": "Simplified microwave door face and enlarged symbolic side-view screen. Square apertures and wave lengths not to scale; long-wave reflection and light passage are qualitative, not EM simulation or leakage measurement.",
+      "scope": "One continuous microwave model and its actual door mesh. Animated housing transparency is a teaching cutaway, not a change in appliance operation. Wave paths and square apertures are symbolic and not to scale, not EM simulation or leakage measurement.",
       "sources": [
         "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
         "https://hyperphysics.phy-astr.gsu.edu/hbase/Waves/mwoven.html",
