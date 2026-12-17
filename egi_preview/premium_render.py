@@ -52,6 +52,32 @@ else:
             out=n.new('ShaderNodeOutputMaterial')
             link(mix.outputs[0],out.inputs['Surface'])
     objs={}
+    # Per-object cutaway fade, sharing only identical authored profiles.
+    # Keep mesh/transform in place; do not replace the appliance with a new scene.
+    fade_cache={}
+    def apply_opacity(obj,keys):
+        original=obj.data.materials[0]
+        key=(original.name,tuple(tuple(k) for k in keys))
+        if key not in fade_cache:
+            m=original.copy()
+            m.name=original.name+' / cutaway '+str(len(fade_cache))
+            nt=m.node_tree
+            out=next(n for n in nt.nodes if n.type=='OUTPUT_MATERIAL' and n.is_active_output)
+            surface=out.inputs['Surface']
+            shader=surface.links[0].from_socket
+            nt.links.remove(surface.links[0])
+            transparent=nt.nodes.new('ShaderNodeBsdfTransparent')
+            mix=nt.nodes.new('ShaderNodeMixShader')
+            nt.links.new(transparent.outputs[0],mix.inputs[1])
+            nt.links.new(shader,mix.inputs[2])
+            nt.links.new(mix.outputs[0],surface)
+            for t,opacity in keys:
+                mix.inputs[0].default_value=opacity
+                mix.inputs[0].keyframe_insert(data_path='default_value',frame=min(b.N,1+round(t*b.FPS)))
+            fade_cache[key]=m
+        obj.data.materials[0]=fade_cache[key]
+    if any('opacity' in o for o in d['objects']):
+        b.S.cycles.transparent_max_bounces=max(32,b.S.cycles.transparent_max_bounces)
     def make(o):
         k=o['kind'];n=o['name'];p=o.get('loc',[0,0,0]);r=o.get('rot',[0,0,0]);m=mats.get(o.get('material'))
         if k=='group':return b.empty(n,p)
@@ -69,6 +95,7 @@ else:
     for o in d['objects']:
         if o['kind']=='group':continue
         x=make(o);objs[o['name']]=x
+        if 'opacity' in o:apply_opacity(x,o['opacity'])
         if o.get('parent'):b.parent_keep(x,objs[o['parent']])
     def along(points,q):
         ps=[Vector(p) for p in points];ls=[(y-x).length for x,y in zip(ps,ps[1:])]

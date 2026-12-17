@@ -24,20 +24,46 @@ class SceneTests(unittest.TestCase):
         self.assertEqual(d['style'],'comic-v1')
         validate_scene(d)
         p=d['camera']
-        self.assertNotEqual(camera_pose(p,0)[1],camera_pose(p,2)[1])
-        self.assertNotEqual(camera_pose(p,4)[0],camera_pose(p,6)[0])
-        self.assertEqual(camera_pose(p,2),camera_pose(p,3.9))
+        for a,b in zip(p['beats'],p['beats'][1:]):
+            self.assertEqual(a['to'],b['from'])
+        self.assertNotEqual(camera_pose(p,4),camera_pose(p,6))
         self.assertEqual(camera_pose(p,6),camera_pose(p,7.9))
-        self.assertEqual(camera_pose(p,8),camera_pose(p,13))
+        self.assertNotEqual(camera_pose(p,8),camera_pose(p,9.5))
+        self.assertEqual(camera_pose(p,9.5),camera_pose(p,13))
         self.assertEqual(camera_pose(p,13),camera_pose(p,20.9))
-        self.assertNotEqual(camera_pose(p,20.9)[1],camera_pose(p,21)[1])
-        self.assertEqual(camera_pose(p,21),camera_pose(p,23.9))
+        self.assertEqual(camera_pose(p,22.7),camera_pose(p,23.9))
+        self.assertEqual(camera_pose(p,0),camera_pose(p,23.9))
+    def test_in_place_cutaway(self):
+        d=json.loads((ROOT/'egi_preview/premium_scenes/microwave_door_mesh.json').read_text())
+        obj={o['name']:o for o in d['objects']}
+        wires=[o for o in obj.values() if o['name'].startswith('Fine door screen')]
+        self.assertEqual(len(wires),57)
+        self.assertTrue(all('visible' not in o for o in wires))
+        self.assertFalse(any(n.startswith(('Macro grid','Macro backing','Screen edge section')) for n in obj))
+        housing=obj['Oven rear housing']
+        self.assertNotIn('visible',housing)
+        self.assertEqual(housing['opacity'][0],[0,1])
+        self.assertEqual(housing['opacity'][-1],[24,1])
+        self.assertLess(min(v for t,v in housing['opacity']),.5)
+        incident=obj['In-place incident microwave']['points']
+        reflected=obj['In-place reflected microwave']['points']
+        self.assertEqual(incident[-1],reflected[0])
+        light=obj['In-place transmitted visible light']['points']
+        self.assertLess(light[0][2],.18)
+        self.assertGreater(light[-1][2],.18)
+        for point in light:
+            if abs(point[2]-.18)<=.04:
+                for w in wires:
+                    axis=0 if 'vertical' in w['name'] else 1
+                    self.assertGreater(abs(point[axis]-w['loc'][axis]),w['dim'][axis]/2+.012)
     def test_bad_camera_plan(self):
         d=json.loads((ROOT/'egi_preview/premium_scenes/microwave_door_mesh.json').read_text())
         bad=copy.deepcopy(d);bad['camera']['beats'][0]['move']=4
         with self.assertRaises(ValueError):validate_scene(bad)
-        bad=copy.deepcopy(d);bad['camera']['beats'][2]['to'][1]=[0,20,0]
-        bad['camera']['beats'][2]['from'][1]=[0,20,0]
+        bad=copy.deepcopy(d);bad['camera']['beats'][3]['to'][1]=[0,20,0]
+        bad['camera']['beats'][3]['from'][1]=[0,20,0]
+        with self.assertRaises(ValueError):validate_scene(bad)
+        bad=copy.deepcopy(d);next(o for o in bad['objects'] if 'opacity' in o)['opacity']=[[0,1],[24,1.5]]
         with self.assertRaises(ValueError):validate_scene(bad)
     def test_backlog(self):
         es=validate(json.loads((ROOT/'config/egi_production_queue.json').read_text())['episodes'])

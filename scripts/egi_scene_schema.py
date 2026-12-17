@@ -30,7 +30,7 @@ def validate_camera(plan):
         need(isinstance(beat,dict) and set(beat)=={'from','to','move'},'camera beat')
         need(number(beat['move'],0,min(2,([4,8,13,18,21,24][i]-TIMES[i])-1)),'camera movement')
         for p in (beat['from'],beat['to']):
-            need(isinstance(p,list) and len(p)==3 and vec(p[0]) and vec(p[1]) and number(p[2],3,25),'camera pose')
+            need(isinstance(p,list) and len(p)==3 and vec(p[0]) and vec(p[1]) and number(p[2],.8,25),'camera pose')
             need(sum(x*x for x in p[1])>=25,'camera distance')
         if beat['move']==0:need(beat['from']==beat['to'],'stationary beat')
     # Validate every native frame, including interpolation (no zero or parallel basis).
@@ -56,10 +56,10 @@ def validate_scene(d):
         kind=o['kind'];name=o['name']
         need(kind in ALLOWED and isinstance(name,str) and 1<=len(name)<=80 and name not in names,'object name/type')
         names.add(name)
-        keys={'kind','name','loc','rot','material','parent','visible','animate','travel'}
+        keys={'kind','name','loc','rot','material','parent','visible','animate','travel','opacity'}
         geometry={'cube':{'dim','bevel'},'cyl':{'radius','depth'},'sphere':{'radius'},'torus':{'major','minor'},'annulus':{'inner','outer','depth','start','end'},'tube':{'points','radius'},'group':set()}[kind]
         need(set(o)<=keys|geometry and vec(o.get('loc',[0,0,0])) and vec(o.get('rot',[0,0,0]),3,-100,100),'transform/keys')
-        if kind=='group':need('parent' not in o and 'material' not in o and 'travel' not in o and 'visible' not in o,'group fields')
+        if kind=='group':need('parent' not in o and 'material' not in o and 'travel' not in o and 'visible' not in o and 'opacity' not in o,'group fields')
         else:need(o.get('material') in mats and ('parent' not in o or o['parent'] in groups),'material/parent')
         if kind=='cube':need(vec(o['dim'],3,.001,30) and number(o.get('bevel',.025),0,.2),'cube')
         if kind in ('sphere','cyl','tube'):need(number(o['radius'],.001,8),'radius')
@@ -67,6 +67,14 @@ def validate_scene(d):
         if kind=='torus':need(number(o['minor'],.001,2) and number(o['major'],o['minor']+.001,10),'torus')
         if kind=='annulus':need(number(o['inner'],.001,10) and number(o['outer'],o['inner']+.001,12) and number(o['start'],0,2*math.pi) and number(o['end'],o['start']+.001,2*math.pi+1e-8),'annulus')
         if kind=='tube':need(2<=len(o['points'])<=40 and all(vec(p) for p in o['points']),'tube path')
+        if 'opacity' in o:
+            keys=o['opacity']
+            need(isinstance(keys,list) and 2<=len(keys)<=32,'opacity keys')
+            prev=-1
+            for k in keys:
+                need(isinstance(k,list) and len(k)==2 and number(k[0],0,24) and k[0]>prev and number(k[1],0,1),'opacity key')
+                prev=k[0]
+            need(keys[0][0]==0 and keys[-1][0]==24,'opacity coverage')
         if 'visible' in o:
             prev=-1
             for w in o['visible']:
@@ -80,7 +88,7 @@ def validate_scene(d):
             t=o['travel'];need(kind=='sphere' and 'parent' not in o and 'location' not in o.get('animate',{}) and set(t)=={'points','start','end','cycles','phase'} and 2<=len(t['points'])<=40 and all(vec(p) for p in t['points']) and number(t['start'],0,24) and number(t['end'],t['start']+.01,24) and number(t['cycles'],.1,30) and number(t['phase'],0,1),'travel')
     need(len(d['shots'])==len(d['anchors'])==len(d['focus'])==6,'shots')
     for i,(shot,anchors,focus) in enumerate(zip(d['shots'],d['anchors'],d['focus'])):
-        need(len(shot)==3 and shot[0]==TIMES[i] and vec(shot[1]) and number(shot[2],3,25),'camera')
+        need(len(shot)==3 and shot[0]==TIMES[i] and vec(shot[1]) and number(shot[2],.8,25),'camera')
         need(1<=len(anchors)<=2 and all(len(a)==2 and isinstance(a[0],str) and 1<=len(a[0])<=28 and vec(a[1]) for a in anchors),'labels')
         need(len(focus)==2 and all(vec(p) for p in focus) and all(a<b for a,b in zip(*focus)),'focus')
     return d
