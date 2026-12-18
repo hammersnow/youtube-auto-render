@@ -30,7 +30,11 @@ jobs:
       episode_id: ${{ steps.select.outputs.episode_id }}
       artifact: ${{ steps.select.outputs.artifact }}
       output: ${{ steps.select.outputs.output }}
-      shards: ${{ steps.partition.outputs.matrix }}
+      shards: ${{ steps.select.outputs.shards }}
+      missing: ${{ steps.select.outputs.missing }}
+      scene_run: ${{ steps.select.outputs.scene_run }}
+      revision: ${{ steps.select.outputs.revision }}
+      attempt: ${{ steps.select.outputs.attempt }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,9 +45,6 @@ jobs:
           python tests/test_egi_production_queue.py
           python tests/test_egi_scene_schema.py
           python -m py_compile egi_preview/premium_scene_common.py egi_preview/premium_compose.py egi_preview/premium_render.py egi_preview/premium_episodes/*.py
-      - name: Define contiguous native frame partitions
-        id: partition
-        run: python egi_preview/premium_shards.py >> "$GITHUB_OUTPUT"
       - name: Select next unproduced episode
         id: select
         env:
@@ -72,19 +73,34 @@ jobs:
           python-version: '3.11'
       - name: Install checksum-verified Blender LTS
         run: bash egi_preview/premium_install.sh
-      - name: Freeze common scene and projected labels
+      - name: Restore frozen scene from prior checkpoint run
+        if: needs.plan.outputs.scene_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: egi-v2-common-scene
+          run-id: ${{ needs.plan.outputs.scene_run }}
+          github-token: ${{ github.token }}
+          path: preview
+      - name: Freeze or verify identical scene and tracked labels
+        env:
+          EGI_SCENE_RUN: ${{ needs.plan.outputs.scene_run }}
         run: |
           python -m py_compile egi_preview/premium_render.py egi_preview/premium_compose.py
           mkdir -p frames preview
-          /tmp/egi-blender/blender -b -t 4 --python-exit-code 1 --python egi_preview/premium_render.py > prepare.log 2>&1 || { tail -100 prepare.log; exit 1; }
-          tail -10 prepare.log
+          if [ -z "$EGI_SCENE_RUN" ]; then
+            /tmp/egi-blender/blender -b -t 4 --python-exit-code 1 --python egi_preview/premium_render.py > prepare.log 2>&1 || { tail -100 prepare.log; exit 1; }
+            tail -10 prepare.log
+            (cd preview && sha256sum egi_queue_v2.blend anchors.json geometry.json > scene.sha256)
+          else
+            echo "REUSE_FROZEN_SCENE from run $EGI_SCENE_RUN"
+          fi
+          (cd preview && sha256sum --check scene.sha256)
           python - <<'PY'
           import json
           d=json.load(open('preview/geometry.json'))
           assert d['native']==[1080,1920,30] and d['frames']==720 and d['samples']==32 and d['denoise']=='OPENIMAGEDENOISE'
           assert len(json.load(open('preview/anchors.json')))==720
           PY
-          (cd preview && sha256sum egi_queue_v2.blend anchors.json geometry.json > scene.sha256)
       - uses: actions/upload-artifact@v4
         with:
           name: egi-v2-blender-dist
@@ -103,11 +119,11 @@ jobs:
             preview/geometry.json
             preview/scene.sha256
           if-no-files-found: error
-          retention-days: 1
+          retention-days: 3
           compression-level: 0
   render:
     needs: [plan, prepare]
-    if: needs.plan.outputs.render == 'true'
+    if: needs.plan.outputs.render == 'true' && needs.plan.outputs.missing == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy:
@@ -117,7 +133,8 @@ jobs:
     env:
       EGI_INSTALL_MODE: render
       EGI_BLENDER_BUNDLE_ONLY: '1'
-      SHARD: ${{ matrix.shard }}
+      EGI_EPISODE: ${{ needs.plan.outputs.episode }}
+      EGI_REVISION: ${{ needs.plan.outputs.revision }}
       START: ${{ matrix.start }}
       END: ${{ matrix.end }}
     steps:
@@ -135,25 +152,26 @@ jobs:
           path: blender-dist
       - name: Install checksum-verified Blender LTS
         run: bash egi_preview/premium_install.sh
-      - name: Verify scene and render 45 native frames
+      - name: Verify source scene and render native checkpoint
         run: |
           (cd preview && sha256sum --check scene.sha256)
           mkdir -p frames
           /usr/bin/time -v -o benchmark.txt /tmp/egi-blender/blender -b preview/egi_queue_v2.blend -t 4 --python-exit-code 1 -o "$PWD/frames/f_####" -s "$START" -e "$END" -a > render.log 2>&1 || { tail -100 render.log; exit 1; }
           tail -10 render.log
-          python egi_preview/premium_check_shard.py "$SHARD" "$START" "$END"
+          python egi_preview/premium_check_shard.py "$START" "$END"
       - uses: actions/upload-artifact@v4
         with:
-          name: egi-v2-shard-${{ matrix.shard }}
+          name: ${{ matrix.name }}
           path: |
             frames/
             manifest.json
             benchmark.txt
           if-no-files-found: error
-          retention-days: 1
+          retention-days: 3
           compression-level: 0
   compose:
     needs: [plan, prepare, render]
+    if: always() && needs.plan.outputs.render == 'true' && needs.prepare.result == 'success' && (needs.render.result == 'success' || needs.render.result == 'skipped')
     runs-on: ubuntu-24.04
     timeout-minutes: 40
     env:
@@ -164,6 +182,7 @@ jobs:
       EGI_INSTALL_MODE: compose
       HF_HUB_DISABLE_TELEMETRY: '1'
       PYTHONUNBUFFERED: '1'
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -175,9 +194,10 @@ jobs:
           path: preview
       - uses: actions/download-artifact@v4
         with:
-          pattern: egi-v2-shard-*
-          path: shards
-          merge-multiple: false
+          name: ${{ needs.plan.outputs.attempt }}
+          path: .
+      - name: Retrieve completed checkpoints across runs
+        run: python egi_preview/premium_download_checkpoints.py
       - name: Install Kokoro and validate all frame shards
         run: |
           bash egi_preview/premium_install.sh
