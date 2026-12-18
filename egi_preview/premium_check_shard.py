@@ -1,8 +1,9 @@
 """Verify an individual native PNG shard and record immutable frame hashes."""
 import hashlib,json,os,sys,struct
 from pathlib import Path
+from premium_shards import shard_range
 idx,start,end=map(int,sys.argv[1:])
-assert 0<=idx<8 and start==idx*90+1 and end==start+89
+assert (start,end)==shard_range(idx), (idx,start,end)
 p=Path('frames')
 names={f'f_{i:04d}.png' for i in range(start,end+1)}
 assert {x.name for x in p.glob('*.png')}==names

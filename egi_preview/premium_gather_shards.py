@@ -1,10 +1,11 @@
-"""Validate all eight lossless frame shards before any final encode."""
+"""Validate all sixteen lossless frame shards before any final encode."""
 import hashlib, json, shutil, sys
 from pathlib import Path
 from PIL import Image
+from premium_shards import TOTAL_FRAMES, SHARD_COUNT, shard_range
 ROOT=Path('shards')
 OUT=Path('frames')
-N=720
+N=TOTAL_FRAMES
 def sha(p):
     return hashlib.file_digest(p.open('rb'),'sha256').hexdigest()
 def main():
@@ -12,10 +13,11 @@ def main():
     assert not list(OUT.iterdir()), 'frames dir not empty'
     seen=set()
     records=[]
-    for i in range(8):
+    assert {p.name for p in ROOT.glob('egi-v2-shard-*')}=={f'egi-v2-shard-{i}' for i in range(SHARD_COUNT)}, 'missing or unexpected shard'
+    for i in range(SHARD_COUNT):
         base=ROOT/f'egi-v2-shard-{i}'
         manifest=json.loads((base/'manifest.json').read_text())
-        lo=i*90+1;hi=lo+89
+        lo,hi=shard_range(i)
         assert (manifest['shard'],manifest['start'],manifest['end'])==(i,lo,hi),manifest
         assert manifest['commit']==sys.argv[1],manifest
         expected={f'f_{j:04d}.png' for j in range(lo,hi+1)}
