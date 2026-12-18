@@ -200,7 +200,7 @@
     {
       "id": "egi-microwave-door-mesh-premium-v2",
       "slug": "microwave_door_mesh",
-      "revision": 5,
+      "revision": 6,
       "scene_type": "declarative",
       "title": "WHY YOUR MICROWAVE WINDOW HAS TINY HOLES",
       "scope": "One continuous microwave model and its actual door mesh. Animated housing transparency is a teaching cutaway, not a change in appliance operation. Wave paths and square apertures are symbolic and not to scale, not EM simulation or leakage measurement.",
