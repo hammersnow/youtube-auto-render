@@ -139,6 +139,10 @@ def main():
                 'review_status':'pending','checkpoints':chunks
             },indent=2))
             print('EGI_CHECKPOINT_PLAN',json.dumps({'saved':len(saved),'missing':len(missing),'frames_saved':sum(c['end']-c['start']+1 for c in saved),'scene_run':scene_run}))
+        else:
+            # Matrix is evaluated before the job-level if expression by Actions.
+            print('shards='+json.dumps(shard_matrix([]),separators=(',',':')),file=output)
+            print('missing=false',file=output)
     if reason=='QUEUE_EMPTY_OR_RETRY_LIMIT':
         print('::warning::No eligible source or bounded recovery capacity. Review source before a new revision.')
 
