@@ -11,6 +11,7 @@ on:
       - 'scripts/egi_scene_schema.py'
       - 'tests/test_egi_scene_schema.py'
       - 'tests/test_egi_production_queue.py'
+      - 'tests/test_egi_render_shards.py'
       - '.github/workflows/egi-production-queue.yml'
   workflow_dispatch:
 permissions:
@@ -29,6 +30,7 @@ jobs:
       episode_id: ${{ steps.select.outputs.episode_id }}
       artifact: ${{ steps.select.outputs.artifact }}
       output: ${{ steps.select.outputs.output }}
+      shards: ${{ steps.partition.outputs.matrix }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,6 +41,9 @@ jobs:
           python tests/test_egi_production_queue.py
           python tests/test_egi_scene_schema.py
           python -m py_compile egi_preview/premium_scene_common.py egi_preview/premium_compose.py egi_preview/premium_render.py egi_preview/premium_episodes/*.py
+      - name: Define contiguous native frame partitions
+        id: partition
+        run: python egi_preview/premium_shards.py >> "$GITHUB_OUTPUT"
       - name: Select next unproduced episode
         id: select
         env:
@@ -101,38 +106,14 @@ jobs:
           retention-days: 1
           compression-level: 0
   render:
-    needs: prepare
+    needs: [plan, prepare]
+    if: needs.plan.outputs.render == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 180
     strategy:
       fail-fast: false
       max-parallel: 8
-      matrix:
-        include:
-          - shard: 0
-            start: 1
-            end: 90
-          - shard: 1
-            start: 91
-            end: 180
-          - shard: 2
-            start: 181
-            end: 270
-          - shard: 3
-            start: 271
-            end: 360
-          - shard: 4
-            start: 361
-            end: 450
-          - shard: 5
-            start: 451
-            end: 540
-          - shard: 6
-            start: 541
-            end: 630
-          - shard: 7
-            start: 631
-            end: 720
+      matrix: ${{ fromJSON(needs.plan.outputs.shards) }}
     env:
       EGI_INSTALL_MODE: render
       EGI_BLENDER_BUNDLE_ONLY: '1'
@@ -154,7 +135,7 @@ jobs:
           path: blender-dist
       - name: Install checksum-verified Blender LTS
         run: bash egi_preview/premium_install.sh
-      - name: Verify scene and render 90 native frames
+      - name: Verify scene and render 45 native frames
         run: |
           (cd preview && sha256sum --check scene.sha256)
           mkdir -p frames
